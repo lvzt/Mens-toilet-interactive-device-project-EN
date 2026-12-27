@@ -1,10 +1,10 @@
 # **_Interactive Urinal Device Project_**
 
-**_Author： Zhentao Lu_**
+**_Author: Zhentao Lu_**
 
 **_02/2015-03/2016_**
 
-**_Copyright belongs to the author_**
+**_Copyright belongs to the author._**
 ***
 # Contents
 # [Preface](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN#preface-1)
@@ -28,7 +28,7 @@
 ### [iv. Summarize functional requirements from use cases](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN#iv-summarize-functional-requirements-from-use-cases-1)
 ### [v. Repeat for secondary use cases](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN#v-repeat-for-secondary-use-cases-1)
 ### [vi. Finalize requirements](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN#vi-finalize-requirements-1)
-# [2. Measurement the need and set targets](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN#2-measurement-the-need-and-set-targets-1)
+# [2. Measure the need and set targets](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN#2-measure-the-need-and-set-targets-1)
 ## [a) Measure the need](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN#a-measure-the-need-1)
 ### [i. Determine measure of effectiveness](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN#i-determine-measure-of-effectiveness-1)
 ### [ii. Apply the Goal-Question-Metric method](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN#ii-apply-the-goal-question-metric-method-1)
@@ -56,7 +56,7 @@
 ## [b) Explore concepts](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN#b-explore-concepts-1)
 ### [i. Combine concept fragments](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN#i-combine-concept-fragments-1)
 ### [ii. Generate integrated concepts](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN#ii-generate-integrated-concepts-1)
-## [c) Identify subsystem](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN#c-identify-subsystem-1)
+## [c) Identify subsystems](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN#c-identify-subsystems-1)
 # [4. Optimize design choices](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN#4-optimize-design-choices-1)
 ## [a) Select concepts](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN#a-select-concepts-1)
 ### [i. Identify alternatives](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN#i-identify-alternatives-1)
@@ -140,177 +140,181 @@
 
 
 # Preface
-This project is based on the process described in the book - Getting Design Right. The author of the book, Dr. Peter L. Jackson, is the professor in School of Operations Research and Information Engineering in Cornell University. This project uses similar terminology as in the book. Readers should focus on the essence of the design, rather than specific terms. 
+This project follows the process described in *Getting Design Right* by Dr. Peter L. Jackson, a professor in Cornell University's School of Operations Research and Information Engineering. It uses terminology similar to that in the book. Readers should focus on the design principles rather than on specific terms.
 
 ![](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/blob/master/Image/preface.jpg)
 
-This project involves eight stages – define, measurement, explore, optimize, develop, validate, execute and iterate.
+This project involves eight stages: define, measure, explore, optimize, develop, validate, execute, and iterate.
 
 ![](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/blob/master/Image/8steps.jpg)
 
-The presented template shows the process of product design and management. As an example, it may not represent a delicate engineering design. Instead, it’s focusing on pre-engineering design and post-engineering test. The traditional “Vee” model clearly indicates two parts of the procedure, the design stage, the manufacture stage, and the assembly and test stage. According to the Vee model, while the project is progressing from the upper left towards the bottom, the design becomes optimized with its details completed. When it progressing further from the bottom towards the upper right, tests are preformed to verify the design at different stages.
+The template illustrates the product design and management process. This example does not attempt to provide a detailed engineering design; instead, it focuses on pre-engineering design and post-engineering testing. The traditional “Vee” model distinguishes the design, manufacturing, assembly, and testing stages. As a project moves from the upper left toward the bottom of the Vee, the design is refined and its details are completed. As it proceeds from the bottom toward the upper right, tests verify the design at different stages.
 
 # 1. Define the problem
 ## a) Define the project
 ### i. Select the project
 
-Starting with an idea. That could be a problem you want to solve. It will lead you to look for possible solutions. The idea can be a solution as well. Then you should think about the problem that the solution can solve, and think about other possible solutions. Alternatively, it can be an idea of making something interesting. In this case, appealing is the feature to be considered through the process. 
+Start with an idea. It might be a problem you want to solve, prompting you to look for possible solutions. The idea might also be a proposed solution; in that case, consider what problem it addresses and what alternative solutions exist. Or it might be an idea for making something interesting. In that case, appeal is an important feature to consider throughout the process.
 
-To illustrate the procedure with an example, here we develop a Interactive urinal device. 
+To illustrate the process, we will develop an interactive urinal device.
 
 ### ii. Sketch the concept
 
-The best way to show your idea is to present it with a schematic drawing. It may be scratched on one piece of paper, which does not contain much details and can be presented conveniently.
+The best way to communicate an idea is with a schematic drawing. Even a simple sketch on a single sheet of paper can convey it clearly and conveniently.
 
-The gaming device we are designing can be installed in toilets in shopping malls. Game will start when a costumer is using the urinal. Advertisement will be displayed when it is idle. 
+The gaming device we are designing can be installed in shopping-mall restrooms. A game starts when a customer uses the urinal; an advertisement is displayed while the device is idle.
 
 ![](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/blob/master/Image/Toilet.jpg)
 
 ### iii. Define and tailor the process
 
-Depending on your time and budget, you need to find the balance between how much resource spending on scheduling, and how much on performing. You may consider skipping part of the procedure presented here, but please note that it should be done with caution. This procedure is developed by many professionals based on decades of practice. Therefore tailoring the procedure requires extensive experience.
+Depending on your time and budget, balance the resources spent on planning against those spent on execution. You may choose to omit parts of the process described here, but do so cautiously. This process reflects decades of professional practice, so tailoring it requires considerable experience.
 
 ### iv. Define the owner, the customer and the user
 
-Base on the relation to the system, there are three type of roles: owner, customer and user. Sometimes these three roles can be represented by the same person, but generally they are different. 
-    Owner: sets design goals and authorizes major design decision.
-    Customer: purchases the system and prepares for the usage.
-    User: actually uses the system.
+Based on their relationship to the system, people take on three roles: owner, customer, and user. One person may fill all three roles, but they are usually distinct.
 
-In our case, the gaming device will be installed in shopping malls,
-    Owner: the vendor
-    Customer: shopping malls
-    User: male adults
+- **Owner:** Sets design goals and authorizes major design decisions.
+- **Customer:** Purchases the system and prepares it for use.
+- **User:** Uses the system.
+
+In this project, the gaming device will be installed in shopping malls:
+
+- **Owner:** The vendor
+- **Customer:** The shopping mall
+- **User:** Adult men
 
 ### v. Write a mission statement
 
-As the project may be complicated, involving many subsystems, at the beginning it's necessary to write a mission statement to describe the goal of the project. The statement should be expressed in the view of the owner. It should be concise and formal. 
+Because a project may be complex and involve many subsystems, begin by writing a mission statement that describes its goal. State it from the owner's perspective, and keep it concise and formal.
 
-The goal of our project is to design a gaming device installed in toilets in shopping malls for gaming and advertising purpose. 
+The goal of this project is to design a gaming device for installation in shopping-mall restrooms, for both gaming and advertising.
 
 ## b) Define the context
 
 ### i. Define the system boundary
 
-Different persons may have different views on the same project, especially the designers. For a project developed by a team, effective communications are essential. For a project developed by many teams, communications may become more difficult. Therefore system boundaries should be defined at the beginning of the process. Within the boundary are internal issues which can be handled by the team; Outside the boundary are external issues which are out of control of the team. If an external issue is related to the project, the team should evaluate its impact; otherwise the team should neglect the issue. When a new event appears, it is necessary to determine whether it is internal, external irrelevant, or external relevant.
+Different people, especially designers, may view the same project differently. Effective communication is essential within a team and becomes more challenging when several teams are involved. Therefore, define the system boundaries at the beginning of the process. Issues within the boundary are internal and can be addressed by the team; issues outside it are external and beyond the team's control. If an external issue affects the project, evaluate its impact; otherwise, set it aside. Whenever a new issue arises, determine whether it is internal, externally relevant, or externally irrelevant.
 
-For our project the gaming device is installed in toilets. The design is focused on the gaming device. Any toilet related modification is not considered here. 
+In this project, the gaming device is installed in a restroom, and the design focuses on the device itself. Modifications to the restroom are outside the scope of this example.
 
 ### ii. Document the context of the system
 
-Now it’s time to think about the relationships between the system we are going to design and the external entities.
+Next, consider the relationships between the system being designed and its external entities.
 
 #### 1. Context diagram
 
-Using context diagram is a concise way to show the relation between the system and the surroundings. 
+A context diagram is a concise way to show the relationships between a system and its surroundings.
 
 ![](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/blob/master/Image/Context%20diagram.png)
 
-The system we are going to design is placed in the center of the drawing. It is surrounded by external entities. Those external entities are linked to the center by lines. Along the line, a sentence is formed by combining the words in the external entity with those in the system. The sentence expresses the relation between the external entity and the system.
+The system being designed appears at the center of the diagram, surrounded by external entities. Lines connect each entity to the system. Together with labels for the system and entity, each line forms a sentence describing their relationship.
 
 #### 2. Context matrices
 
-The sentences generated in the previous section are presented in the table below.
+The relationships identified in the previous section are summarized in the table below.
 
 | | Adult Male | Shopping mall | Interactive urinal device | Installation personnel | cleaner |
 | --- | --- | --- | --- | --- | --- |
 | Adult Male | | | use | | |
-| Shopping mall | | | display ad on | | |
+| Shopping mall | | | display advertisements on | | |
 | Interactive urinal device | used by | ad displayed on | | installed by | cleaned by |
 | Installation personnel | | | install | | |
 | Cleaner | | | clean | | | 
 
 ### iii. Study the current context
 
-It is important to consider the context in which the system will be used. Therefore it's necessary to visit customers, examine the environment, and collect information. When studying the environment, we should act as the following roles: observer, apprentice and partner. As an observer we just watch the process without changing anything. As an apprentice we should learn the current process and think about the reason of doing it. Sometimes an apprentice can transfer to a questioner. As a partner we need to get involved in the process a little deeper and look for alternative ways to complete the same task. Note that the collected information should be processed afterwards, so that redundant information can be removed.
+To understand the context in which the system will be used, visit customers, observe the environment, and collect information. During these visits, take one of three roles: observer, apprentice, or partner. As an observer, watch the process without interfering. As an apprentice, learn how the process works and why; this may involve asking questions. As a partner, become more involved and explore alternative ways to complete the task. Afterwards, review the collected information and remove redundancies.
 
 In our case, the environment is shopping malls. Things worth noticing are
-* Children that are under-age may used the toilet.
-* People tends to ware more clothes in winter than in summer.
+* Children may use the restroom.
+* People tend to wear more clothing in winter than in summer.
 
 ### iv. Collect customer comments
 
-Customer comments may be a good source of information, which can be obtained from surveys, error logs, warranty clauses etc.
+Customer feedback is a valuable source of information. It can be gathered from surveys, error logs, warranty claims, and other sources.
 
-For our project customers may concern 
-* does the device have good sensitivity?
-* is the game fun to play?
-* can measures be taken to prevent users playing the game for too long?
-* is the device robust? Is it easy to maintenance? 
-* can the device receive and display advertisements properly?
+For this project, customers may ask:
 
-### v. Summarize the project(product) objectives
+* Is the device sufficiently sensitive?
+* Is the game enjoyable?
+* Can users be discouraged from occupying the urinal for too long?
+* Is the device durable and easy to maintain?
+* Can the device receive and display advertisements correctly?
 
-After receiving enough feedback from customers, it’s necessary to process the information and summarize the project objectives. The methods are diving and surfacing. To dive is to focus on details; To Surface is to summarize the details and form an abstract concept. In practice it's better to put related subjects together, combine and summarize them. 
+### v. Summarize the project (product) objectives
 
-The goal of our project is to design a gaming device installed on toilets in shopping malls, with minimum modification to the environment during the installation. The game should be fun to play. The device should be robust, water-proof, easy to clean and maintenance, having good sensitivity. Measures can be taken to prevent long time occupation of the toilet.
+After gathering sufficient customer feedback, analyze it and summarize the project objectives. This can be done by “diving” into details and then “surfacing” to form a more abstract view. In practice, group related topics and synthesize them.
+
+The goal is to design a gaming device for installation on urinals in shopping malls, with minimal changes to the surrounding environment. The game should be enjoyable, and the device should be durable, waterproof, easy to clean and maintain, and sufficiently sensitive. It should also help discourage users from occupying the urinal for too long.
 
 ## c) Define functional requirements
 
-Now it's time to document functional requirements of the system. Here we need to figure out what functions the system **shall have**. Note that the requirements are stated using “shall have” instead of “should have”. When defining requirements, we should pay attention not to restrict the design; On the other hand, we should not miss any requirements. “Diving-and-surfacing” method is especially useful here. Collecting low level requirements is not a waste of time, as they can be used in later stages. 
+Now document the system's functional requirements: what functions the system **shall have**. Requirements use “shall,” not “should.” When defining them, avoid constraining the design, but make sure none are overlooked. The “diving and surfacing” method is especially useful here. Recording low-level requirements is worthwhile because they may be used in later stages.
 
 ### i. Collect use cases
 
-Use case are examples of different users interacting with the system. Different perspective results in different use cases. It's a good time for the team to brainstorm more use cases
+Use cases describe how different users interact with the system. Different perspectives produce different use cases, so this is a good time for the team to brainstorm additional examples.
 
-For our project, use cases are listed below,
-* an adult male plays the game
-* a technician installs the device on the toilet
-* a cleaner cleans the toilet
-* a shopping mall staff displays advertisements 
-* when the toilet is occupied for too long, the game shall cease and a message shall be displayed on the screen to suggest that the user shall finish using the toilet as soon as possible
-* a technician fixes the device
+The use cases for this project are:
 
-Picture is made using IBM Rational Rhapsody
+* An adult man plays the game.
+* A technician installs the device on the urinal.
+* A cleaner cleans the restroom.
+* A shopping-mall employee displays advertisements.
+* If the urinal is occupied for too long, the game stops and a message appears asking the user to finish and leave as soon as possible.
+* A technician repairs the device.
+
+The diagram was created using IBM Rational Rhapsody.
 ![Use Case](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/blob/master/Image/01%20UseCase.jpg)
 
 ### ii. Prioritize use cases
 
-Normally the team will collect many use cases. It's important to prioritize the use cases according to three levels: high: system behaviours should be described; medium: if time allows, system behaviours should be described; low: no description is necessary.
+Teams typically collect many use cases. Prioritize them at three levels: **High** means the system behaviour should be described; **Medium** means it should be described if time permits; **Low** means no description is necessary.
 
-In our case, the use cases are summarized and sorted, listed in the table below
+The use cases for this project are prioritized in the table below.
 
 | Use cases | Priority |
 | --- | --- |
-| An adult male plays the game | High |
-| A technician installs the device on the toilet | Low |
-| A cleaner cleans the toilet | Low |
-| A shopping mall staff displays advertisements | Medium |
-| When the toilet is occupied for too long, the game shall cease and a message shall be displayed on the screen to suggest that the user shall finish using the toilet as soon as possible | High |
-| A technician fixes the device | Medium |
+| An adult man plays the game | High |
+| A technician installs the device on the urinal | Low |
+| A cleaner cleans the restroom | Low |
+| A shopping-mall employee displays advertisements | Medium |
+| If the urinal is occupied for too long, the game stops and a message prompts the user to finish and leave | High |
+| A technician repairs the device | Medium |
 
 ### iii. Describe use case behaviours
 
-The table describing use case behaviours contains five parts: name of use cases, initial state of the system, behaviour description, ending status and remarks. Behaviour description can be started from any stage of the system. Details shall be summarized to high level function requirements. The table may contain information about the inner structure of the system, which is only for description purpose. The structure in the actual design may be totally different.
+The use-case behaviour table has five parts: the use-case name, the system's initial state, a description of the behaviour, the ending state, and remarks. A behaviour description can begin from any system state. Its details should ultimately be summarized as high-level functional requirements. The table may mention the system's internal structure for explanatory purposes only; the final design may be different.
 
-**Name: an adult male plays the game**
+**Name: An adult man plays the game**
 
-**Initial state: the system is idle and displays ad**
+**Initial state: The system is idle and displays an advertisement.**
 
 | Operator | System |
 | --- | --- | 
-| An adult male will use the toilet | Interactive urinal device |
-| The adult male approaches the toilet | |
-| | The system detects human being nearby |
+| An adult man uses the urinal | Interactive urinal device |
+| The adult man approaches the urinal | |
+| | The system detects a nearby person |
 | | The system displays instructions |
-| The adult male confirms readiness by sound | |
+| The adult man confirms readiness with a sound | |
 | | The system detects the sound |
 | | The system counts down to start the game |
-| The adult male starts to use the toilet | |
-| | The system detects fluid |
-| | The system starts the game, detects the pressure of the fluid, count the time |
-| The adult male finishes using the toilet | |
+| The adult man begins using the urinal | |
+| | The system detects liquid |
+| | The system starts the game, detects the liquid pressure, and tracks the elapsed time |
+| The adult man finishes using the urinal | |
 | | The system shows the result |
-| The adult male leaves | |
-| | The system displays messages indicating the adult male to leave |
+| The adult man leaves | |
+| | The system displays a message prompting him to leave |
 
-**End state: the system is idle and displays ad** 
+**End state: The system is idle and displays an advertisement.**
 
-The flow diagram designed by using IBM Rational Rhapsody is shown below
+The flow diagram below was created using IBM Rational Rhapsody.
 
 ![ActivityDiagram_Blackbox](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/blob/master/Image/02%20ActivityDiagram_Blackbox.jpg)
 
-The details of use cases are illustrated in the background matrix table below
+The use-case details are illustrated in the context matrix below.
 
 | Is related to | Adult male | Gaming device | Body detector | Sound detector | Fluid detector | Result of the game |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -321,45 +325,45 @@ The details of use cases are illustrated in the background matrix table below
 | Fluid detector | `detects` | `is inside` | | | | |
 | Result of the game | `is seen by` | `is inside` | | | | |
 
-Body, fluid and sound detections are different components of the system. They are here just for description purpose, which may not exist in the actual design.
+Body, liquid, and sound detection are shown as separate system components for explanatory purposes; the final design may not include them as separate components.
 
-Cells marked with shadow indicates actions within the system, which can be designed. The rests are out of control of the system.
+Shaded cells indicate actions performed by the system and therefore subject to design. The remaining actions are outside the system's control.
 
-Similarly we can work out the rest of use cases. System behaviours that have been analyzed will be neglected.
+The other use cases can be analyzed in the same way. Behaviors already analyzed do not need to be repeated.
 
-**Name: When the toilet is occupied for too long, the game shall cease and a message shall be displayed on the screen to suggest that the user shall finish using the toilet as soon as possible **
+**Name: The game stops if the urinal is occupied for too long, and a message prompts the user to finish and leave.**
 
-**Initial state: the system shows the result of the game**
+**Initial state: The system displays the game result.**
 
 | Operator | System |
 | --- | --- | 
-| An adult is using the toilet | Interactive urinal device |
-| The adult male continues occupying the toilet after finish using it | |
-| | The system detects that the same person occupying the toilet |
-| | The system displays displays a message that suggests the adult male should leave |
+| An adult man is using the urinal | Interactive urinal device |
+| The adult man continues occupying the urinal after finishing | |
+| | The system detects that the same person is still there |
+| | The system displays a message prompting him to leave |
 
-**End state: the system is idle and displays ad** 
+**End state: The system is idle and displays an advertisement.**
 
-If new information appears during the analysis, it should be added in the background matrix table. For our case, it remains the same. 
+If new information emerges during the analysis, add it to the context matrix. No changes were needed in this example.
 
 ### iv. Summarize functional requirements from use cases	
 
-Based on the analysis, system function requirements are listed below
+The functional requirements identified through this analysis are:
 
-* The device can display ad when idling
-* The device can receive the ad to be displayed
-* The device can detect approaching human being
-* The device can display game instructions
-* The device can detect the sound of human being
-* The device can count down to start the game
-* The device can detect fluid
-* The device can interact with the user based on the pressure and direction of the fluid
-* The device can calculate and display the result of the game
-* The device can display the message to suggest that the user shall finish using the toilet as soon as possible
+* The device can display advertisements while idle.
+* The device can receive advertisements for display.
+* The device can detect an approaching person.
+* The device can display game instructions.
+* The device can detect a person's voice.
+* The device can count down to the start of the game.
+* The device can detect liquid.
+* The device can interact with the user based on the liquid's pressure and direction.
+* The device can calculate and display the game result.
+* The device can display a message prompting the user to finish and leave when the urinal has been occupied for too long.
 
 ### v. Repeat for secondary use cases
 
-We have analysed primary use cases. Secondary use cases, such as the system is overused or malfunctioning shall be analysed and added in the table.
+After analyzing the primary use cases, analyze secondary use cases—such as the system being overused or malfunctioning—and add them to the table.
 
 | Use case | Priority |
 | --- | --- |
@@ -368,126 +372,128 @@ We have analysed primary use cases. Secondary use cases, such as the system is o
 | A technician installs the device on the toilet | Low |
 | A cleaner cleans the toilet | Low |
 | A shopping mall staff displays advertisements | Medium |
-| When the toilet is occupied for too long, the game shall cease and a message shall be displayed on the screen to suggest that the user shall finish using the toilet as soon as possible | High |
+| If the urinal is occupied for too long, the game stops and a message prompts the user to finish and leave | High |
 | A technician fixes the device | Medium |
 | Secondary use case | |
-| The system switches to a power saving mode during night | High |
-| The system can wake up automatically in the morning | High |
+| The system switches to power-saving mode at night | High |
+| The system wakes automatically in the morning | High |
 
 ### vi. Finalize requirements	
 
-Based on the analysis of major and minor use cases, function requirements of the system are listed in the table below
+The system's functional requirements, based on the primary and secondary use cases, are listed below.
 
 | No. | Requirements | Function name |
 | --- | --- | --- |
-| OR1 | The device can display ad when idling | Ad display |
-| OR2 | The device can receive the ad to be displayed | Message receiving |
-| OR3 | The device can detect approaching human being | Body detection |
+| OR1 | The device can display advertisements while idle | Advertisement display |
+| OR2 | The device can receive advertisements for display | Message receiving |
+| OR3 | The device can detect an approaching person | Body detection |
 | OR4 | The device can display game instructions | Instruction display |
-| OR5 | The device can detect the sound of human being | Sound detection |
-| OR6 | The device can count down to start the game | Countdown |
-| OR7 | The device can detect fluid | Fluid detection |
-| OR8 | The device can interact with the user based on the pressure and direction of the fluid | Pressure and direction detection |
+| OR5 | The device can detect a person's voice | Sound detection |
+| OR6 | The device can count down to the start of the game | Countdown |
+| OR7 | The device can detect liquid | Liquid detection |
+| OR8 | The device can interact with the user based on the liquid's pressure and direction | Pressure and direction detection |
 | OR9 | The device can calculate and display the result of the game | Result display |
-| OR10 | The device can display the message to suggest that the user shall finish using the toilet as soon as possible | Leaving message display |
-| OR11 | The system switches to a power saving mode during night | Power saving mode |
-| OR12 | The system can wake up automatically in the morning | Automatically waking up |
+| OR10 | The device can display a message prompting the user to finish and leave when the urinal has been occupied for too long | Leaving message display |
+| OR11 | The system can switch to power-saving mode at night | Power-saving mode |
+| OR12 | The system can wake automatically in the morning | Automatic wake-up |
 
-# 2. Measurement the need and set targets	
+# 2. Measure the need and set targets
 
-In this stage, based on the previous analysis, such as customer's feedback, we need to
-* measure how well the product satisfying the requirements
-* measure the importance of each requirement for the customer
-* set technical targets for the product, which can make it more competitive than similar products in the market
+At this stage, use the findings from the previous analysis, including customer feedback, to:
+
+* Measure how well the product meets the requirements.
+* Measure the importance of each requirement to the customer.
+* Set technical targets that can make the product more competitive in the market.
 
 ## a) Measure the need	
 
-Measure of effectiveness is to evaluate how much the product satisfies the targets. In practice, methods can be used for the evaluation are quantifying customer's requirements, sorting them in order according to their priorities, and developing measurement graph.
+Measures of effectiveness show how well the product meets its targets. Practical evaluation methods include quantifying customer requirements, ranking them by priority, and creating measurement charts.
 
 ### i. Determine measure of effectiveness	
 
-There are many ways to collect data, such as costumer survey. But quantitatively measure the effectiveness is not easy, we use Goal-Question-Metric (GQM) method for gathering the information.
+Data can be collected in many ways, including customer surveys. Quantifying effectiveness is not always easy, so we use the Goal-Question-Metric (GQM) method to guide data collection.
 
 ### ii. Apply the Goal-Question-Metric method
 
 #### 1. Identify the goals of the measurement	
 
-To identify the goals of the measurement, we need to work out the following subjects
-* the project or procedure to be measured
-* the goal of the measurement, such as to understand, control, design or improve 
-* the measurement quality of the project or procedure
-* the perspective of the measurement
-* the context of the measurement
+To define the measurement goals, identify:
 
-Based on the feedback of customers, the goals for our gaming device are summarized as follows
-* the modification to the existing toilet structure shall not be very large
-* the device shall be sensitive
-* the game shall be interesting 
-* the device shall be waterproof
-* it shall be easy to clean the device
-* the device shall display the message to suggest that the user shall finish using the toilet as soon as possible 
-* the device shall be able to switch to power saving mode and wake up automatically
-* it shall be easy to maintain the device
+* The project or process to be measured.
+* The purpose of the measurement, such as understanding, controlling, designing, or improving something.
+* The quality of the project or process to be measured.
+* The perspective from which the measurement is made.
+* The context in which the measurement takes place.
+
+Based on customer feedback, the goals for our gaming device are:
+
+* Minimize modifications to the existing restroom structure.
+* Ensure that the device is responsive.
+* Make the game enjoyable.
+* Make the device waterproof.
+* Make the device easy to clean and maintain.
+* Display a message prompting users to finish and leave when the urinal has been occupied for too long.
+* Enable the device to enter power-saving mode and wake automatically.
 
 Finally, we get the table below
 
 | | Analysis (the project or procedure to be measured) | the goal of the measurement (understand, control, design or improve) | Is related to (Measure the quality of the product) | Perspective (the personal to evaluate the quality or measure the goals) | Context |
 | --- | --- | --- | --- | --- | --- |
-| the modification to the existing structure | the interactive urinal device | control | structure | installation personal | men's toilet |
-| the device shall be sensitive | the interactive urinal device | design | sensitivity | user (adult male) | men's toilet |
-| the game shall be interesting  | the interactive urinal device | design | interest | user (adult male) | men's toilet |
-| the device shall be waterproof | the interactive urinal device | control | waterproof | installation personal | men's toilet |
-| it shall be easy to clean the device | the interactive urinal device | control | cleaning | cleaner | men's toilet |
-| the device shall display the message to suggest that the user shall finish using the toilet as soon as possible | the interactive urinal device | control | usage rate | user (adult male) | men's toilet |
-| the device shall be able to switch to power saving mode and wake up automatically | the interactive urinal device | design | power saving | customer | men's toilet |
-| it shall be easy to maintain the device | the interactive urinal device | design | structure | customer | men's toilet |
+| Modifications to the existing structure | the interactive urinal device | control | structural impact | installation personnel | men's restroom |
+| The device shall be responsive | the interactive urinal device | design | responsiveness | user (adult male) | men's restroom |
+| The game shall be enjoyable | the interactive urinal device | design | user enjoyment | user (adult male) | men's restroom |
+| The device shall be waterproof | the interactive urinal device | control | waterproofing | installation personnel | men's restroom |
+| The device shall be easy to clean | the interactive urinal device | control | ease of cleaning | cleaner | men's restroom |
+| The device shall display a message prompting the user to finish and leave | the interactive urinal device | control | usage duration | user (adult male) | men's restroom |
+| The device shall switch to power-saving mode and wake automatically | the interactive urinal device | design | power saving | customer | men's restroom |
+| The device shall be easy to maintain | the interactive urinal device | design | maintainability | customer | men's restroom |
 
 #### 2. Refine the goals with questions	
 
-Here we interpret the targets into specific questions. In this way it's very helpful to get a feeling on the mission to be accomplished. 
+Next, translate the targets into specific questions. This helps clarify what needs to be accomplished.
 
 | Targets | Questions |
 | --- | --- |
-| the modification to the existing structure | Does the installation require drilling holes on the wall or other mechanical modifications on the existing structure? <br /> How many holes to be drilled? <br /> How big is the affected area? |
-| the device shall be sensitive | When someone approaching the toilet, how long it takes the devices to show instructions? <br /> When someone is interacting with the device, how quick will the device react? <br /> After the game is over, how long it takes to show the result? |
-| the game shall be interesting | Does the user enjoy the game? <br /> Does he want to play it again? |
-| the device shall be waterproof | How long can the device stay in the water while functioning? |
-| it shall be easy to clean the device | How long it takes to clean the device? <br /> Will cleaning agents damage the device? |
-| the device shall display the message to suggest that the user shall finish using the toilet as soon as possible | the interactive urinal device | Generally, how long will a user occupies the toilet? |
-| the device shall be able to switch to power saving mode and wake up automatically | When shall the device switch to power saving mode? <br /> When shall the device wake up? |
-| it shall be easy to maintain the device | How long it takes to fix the device? |
+| Modifications to the existing structure | Does installation require drilling holes or otherwise altering the existing structure? <br /> How many holes would need to be drilled? <br /> How large is the affected area? |
+| The device shall be responsive | How long does the device take to display instructions when someone approaches the urinal? <br /> How quickly does it respond during interaction? <br /> How long does it take to display the result after the game ends? |
+| The game shall be enjoyable | Does the user enjoy the game? <br /> Would the user want to play it again? |
+| The device shall be waterproof | How long can the device remain submerged and continue to function? |
+| The device shall be easy to clean | How long does it take to clean the device? <br /> Can cleaning agents damage it? |
+| The device shall display a message prompting the user to finish and leave | How long does a user typically occupy the urinal? |
+| The device shall switch to power-saving mode and wake automatically | When should the device switch to power-saving mode? <br /> When should it wake up? |
+| The device shall be easy to maintain | How long does it take to repair the device? |
 
 #### 3. Specify the metrics	
 
-Considering the trade off between the quality of the information and the required efforts for collecting the data, we have two kinds of metrics for the above questions, the ideal metrics and the practical metrics. The ideal metrics are the results from directly answering the questions based on the collected data. When that is not possible (due to time, cost, or other issues), practical metrics can be applied. Due to the cost, time and viability, sometimes we use rough metrics. 
+Balancing the quality of information against the effort required to collect it, we use two kinds of metrics: ideal and practical. Ideal metrics directly answer the questions using collected data. When that is not feasible because of time, cost, or other constraints, practical or approximate metrics can be used.
 
 | Targets | Questions | Ideal metrics | Rough metrics | 
 | --- | --- | --- | --- |
-| the modification to the existing structure | Does the installation require drilling holes on the wall or other mechanical modifications to the existing structure? <br /> How big is the affected area? | The number of holes to be drilled <br /> The size of the affected area | <br /> The contact area between the device and the toilet |
-| the device shall be sensitive | When someone approaching the toilet, how long it takes the devices to show instructions? <br /> When someone is interacting with the device, how quick will the device react? <br /> After the game is over, how long it takes to show the result? | The time between an adult stands in front of the toilet and the device displays gaming instructions <br /> The time between liquid flowing in the toilet and the corresponding reaction on the screen <br /> The time between the interaction stops and the device shows the result | |
-| the game shall be interesting | Does the user want to play it again? | The times a user plays the game | The average times 3-5 users play the game |
-| the device shall be waterproof | How long can the device stay in the water while functioning? | The time the device can stay in water while functioning | |
-| it shall be easy to clean the device | How long it takes to clean the device? <br /> Will cleaning agents damage the device? | The time it takes to clean the device <br /> The amount of cleaning agents that may damage the device | |
-| the device shall display the message to suggest that the user shall finish using the toilet as soon as possible | the interactive urinal device | Generally, how long will a user occupies the toilet? | The average time a user occupies the toilet during a day | The average time of 3-5 users occupy the toilet |
-| the device shall be able to switch to power saving mode and wake up automatically | When shall the device switch to power saving mode? <br /> When shall the device wake up? | The time the device switches to power saving mode <br /> The time the device wakes up | |
-| it shall be easy to maintain the device | How long it takes to fix the device? | The time it takes to fix the device | The time it take to fix mechanical failures <br /> The time it takes to fix electronic failures |
+| Modifications to the existing structure | Does installation require drilling holes or otherwise altering the existing structure? <br /> How large is the affected area? | Number of holes to be drilled <br /> Size of the affected area | <br /> Contact area between the device and the urinal |
+| The device shall be responsive | How long does the device take to display instructions when someone approaches the urinal? <br /> How quickly does it respond during interaction? <br /> How long does it take to display the result after the game ends? | Time from a user approaching the urinal to the display of instructions <br /> Time from liquid entering the urinal to the corresponding screen response <br /> Time from the end of the interaction to display of the result | |
+| The game shall be enjoyable | Would the user want to play the game again? | Number of times a user plays the game | Average number of times 3–5 users play the game |
+| The device shall be waterproof | How long can the device remain submerged and continue to function? | Time the device can remain submerged and functioning | |
+| The device shall be easy to clean | How long does it take to clean the device? <br /> Can cleaning agents damage it? | Time required to clean the device <br /> Amount of cleaning agent that may damage the device | |
+| The device shall display a message prompting the user to finish and leave | How long does a user typically occupy the urinal? | Average time a user occupies the urinal during a day | Average time for 3–5 users to occupy the urinal |
+| The device shall switch to power-saving mode and wake automatically | When should the device switch to power-saving mode? <br /> When should it wake up? | Time the device switches to power-saving mode <br /> Time the device wakes up | |
+| The device shall be easy to maintain | How long does it take to repair the device? | Time required to repair the device | Time required to repair mechanical failures <br /> Time required to repair electronic failures |
 
 #### 4. Develop Data collection methods	
 
-According to the target-question-metric method, the last step is to develop data collection methods. If it is difficult to collect data, we might consider repeat the previous step and redesign the rough metrics. There are two ways to collect date: for general questions we use costumer survey; and for data requires repeatedly observation, we use the data collection table.
+The final step in the GQM method is to define how data will be collected. If data are difficult to obtain, revisit the previous step and revise the approximate metrics. We use customer surveys for general questions and data-collection tables when repeated observations are required.
 
 | Targets | Questions | Ideal metrics | Rough metrics | Data collection method |
 | --- | --- | --- | --- | --- |
-| the modification to the existing structure | Does the installation require drilling holes on the wall or other mechanical modifications to the existing structure? <br /> How big is the affected area? | The number of holes to be drilled <br /> The size of the affected area | <br /> The contact area between the device and the toilet | Estimated from the design <br /> Estimated from the design <br /> Estimated from the design |
-| the device shall be sensitive | When someone approaching the toilet, how long it takes the devices to show instructions? <br /> When someone is interacting with the device, how quick will the device react? <br /> After the game is over, how long it takes to show the result? | The time between an adult stands in front of the toilet and the device displays gaming instructions <br /> The time between liquid flowing in the toilet and the corresponding reaction on the screen <br /> The time between the interaction stops and the device shows the result | | Customer survey <br /> Customer survey <br /> Customer survey |
-| the game shall be interesting | Does the user want to play it again? | The times a user plays the game | The average times 3-5 users play the game | | Customer survey |
-| the device shall be waterproof | How long can the device stay in the water while functioning? | The time the device can stay in water while functioning | | Data collection table |
-| it shall be easy to clean the device | How long it takes to clean the device? <br /> Will cleaning agents damage the device? | The time it takes to clean the device <br /> The amount of cleaning agents that may damage the device | | Customer survey <br /> Estimated from the design |
-| the device shall display the message to suggest that the user shall finish using the toilet as soon as possible | the interactive urinal device | Generally, how long will a user occupies the toilet? | The average time a user occupies the toilet during a day | The average time of 3-5 users occupy the toilet | Data collection table |
-| the device shall be able to switch to power saving mode and wake up automatically | When shall the device switch to power saving mode? <br /> When shall the device wake up? | The time the device switches to power saving mode <br /> The time the device wakes up | | Customer survey <br /> Customer survey |
-| it shall be easy to maintain the device | How long it takes to fix the device? | The time it takes to fix the device | The time it take to fix mechanical failures <br /> The time it takes to fix electronic failures | Estimated from the design <br /> Estimated from the design |
+| Modifications to the existing structure | Does installation require drilling holes or otherwise altering the existing structure? <br /> How large is the affected area? | Number of holes to be drilled <br /> Size of the affected area | Contact area between the device and the urinal | Estimated from the design |
+| The device shall be responsive | How long does the device take to display instructions when someone approaches the urinal? <br /> How quickly does it respond during interaction? <br /> How long does it take to display the result after the game ends? | Time from a user approaching the urinal to the display of instructions <br /> Time from liquid entering the urinal to the corresponding screen response <br /> Time from the end of the interaction to display of the result | | Customer survey <br /> Customer survey <br /> Customer survey |
+| The game shall be enjoyable | Would the user want to play the game again? | Number of times a user plays the game | Average number of times 3–5 users play the game | Customer survey |
+| The device shall be waterproof | How long can the device remain submerged and continue to function? | Time the device can remain submerged and functioning | | Data-collection table |
+| The device shall be easy to clean | How long does it take to clean the device? <br /> Will cleaning agents damage it? | Time required to clean the device <br /> Amount of cleaning agent that may damage the device | | Customer survey <br /> Estimated from the design |
+| The device shall display a message prompting the user to finish and leave | How long does a user typically occupy the urinal? | Average time a user occupies the urinal during a day | Average time for 3–5 users to occupy the urinal | Data-collection table |
+| The device shall switch to power-saving mode and wake automatically | When should the device switch to power-saving mode? <br /> When should it wake up? | Time the device switches to power-saving mode <br /> Time the device wakes up | | Customer survey <br /> Customer survey |
+| The device shall be easy to maintain | How long does it take to repair the device? | Time required to repair the device | Time required to repair mechanical failures <br /> Time required to repair electronic failures | Estimated from the design <br /> Estimated from the design |
 
-When testing the waterproofness of the device, data collected at different time may be listed in the data collection table below,
+When testing the device's waterproofing, record observations made at different times in a data-collection table such as the one below:
 
 * Product name:
 * Observer's name:
@@ -502,20 +508,21 @@ When testing the waterproofness of the device, data collected at different time 
 
 ### iii. Weigh the product objectives	
 
-Now it's time to figure out which properties are the most important for customers. As we haven't developed a specific design of the product yet, only the qualitative analysis can be provided at the moment, while the quantitative analysis will be conducted later. When sorting out the product objectives based on their priorities, following issues need to be concerned,
+Next, determine which product attributes matter most to customers. Because the product design has not yet been developed, this stage uses qualitative analysis; quantitative analysis can follow later. When prioritizing product objectives, consider:
 
-* Is it useful to sort out the product objectives based on their priorities? Is it possible to reach the final decision if results based on quantitative analysis are available?
-* Who will perform the sorting? Base on the perspective of which group? The owner? The customer? The user?
-* Some of the comparisons are contradictory. Is it necessary to perform comparison based on safety and cost-effectiveness?
-* How accurate does the survey reflect the preferences of the respondents? Are the preferences of the respondents in accordance to the product objectives developed by the team? 
+* Is prioritizing the product objectives useful? Can quantitative results support a final decision?
+* Who will rank the objectives, and from whose perspective: the owner's, the customer's, or the user's?
+* Some comparisons may conflict. Should they be evaluated in terms of safety and cost-effectiveness?
+* How accurately does the survey reflect respondents' preferences? Are those preferences consistent with the product objectives defined by the team?
 
-The procedure consist of four steps: 
-1. Sort the product objectives to different categories according to their similarities
-2. Render each category with a weighing factor; The summed weighing factors of each category is 1; The higher the value, the more important the product objective
-3. Multiply the priority with the weighing factor
-4. Sort the result according to descending order
+The procedure has four steps:
 
-For our project, there is no similarity between different product objectives, therefore each goal takes its own category
+1. Group similar product objectives into categories.
+2. Assign a weighting factor to each category. The factors should sum to 1; a higher factor indicates greater importance.
+3. Multiply each objective's priority by its weighting factor.
+4. Sort the results in descending order.
+
+For this project, the product objectives are distinct, so each objective forms its own category.
 
 | Modification to the existing structure | Sensitivity | Fun | Waterproof | Easy to clean | Alert message | Power saving | Easy to maintain |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -523,7 +530,7 @@ For our project, there is no similarity between different product objectives, th
 
 ![](/Image/Weigh%20the%20product%20objectives.jpg)
 
-The sorted product targets are
+The resulting product objectives, ranked by priority, are:
 
 | Product target | Priority | Level |
 | --- | --- | --- |
@@ -541,17 +548,17 @@ The sorted product targets are
 | Switch to power saving mode during the night automatically | 0.025 | 12 |
 | Wake up during the day automatically | 0.025 | 12 |
 
-The pie chart of the results
+The results are shown in the pie chart below.
 
 ![](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/blob/master/Image/16%20Pie%20chart.jpg)
 
 ### iv. Benchmark competition on measures of effectiveness	
 
-Next we study the existing product in the market. The product developed by SEGA, by companies in India and London are displayed,
+Next, we examine existing products on the market. The examples below are products from SEGA, India, and London.
 
 ![](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/blob/master/Image/three%20product.jpg)
 
-In the table below an evaluation of the three products are presented
+The table below compares the three products.
 
 | | SEGA | India | London |
 | --- | --- | --- | --- |
@@ -562,7 +569,7 @@ In the table below an evaluation of the three products are presented
 | Game | 2D games | Unknown | 2D and 3D games | 
 | Date of the report released | Oct 2011 | Jan 2014 | Nov 2011 |
 
-Evaluation of the three products (1-5, higher score represents better performance)
+Evaluation of the three products (1–5; a higher score indicates better performance):
 
 | | SEGA | India | London |
 | --- | --- | --- | --- |
@@ -578,15 +585,15 @@ Displayed in chart
 
 ## b) Translate to technical requirements	
 
-The next step is to translate the product objectives to engineering characteristics, and set norms to evaluate those characteristics. As there might be mismatches between the perspective of customers and engineers, extensive communication is more than important. 
+Next, translate the product objectives into engineering characteristics and define measures for evaluating them. Because customers and engineers may have different perspectives, clear and extensive communication is essential.
 
 ### i. The house of quality	
 
-One way to facilitate effective communication is use the house of quality. It is a matrix which determines the relation between customer's anticipations and engineering characteristics. This matrix reveals all the questions that worth to be discussed by designers and engineers.<br/>
+One way to facilitate effective communication is to use the House of Quality. This matrix maps customer expectations to engineering characteristics and highlights issues that designers and engineers need to discuss.<br/>
 
 ![](/Image/The%20house%20of%20quality.jpg)
 
-The aim of using house of quality is to determine target technical performance measure rather than set targets or make decisions. The goal is to make sure that the product objectives matches customer anticipations.<br/>
+The House of Quality helps determine target technical performance measures; it does not set targets or make decisions on its own. Its purpose is to ensure that the product objectives align with customer expectations.<br/>
 
 It is constructed through the following steps:
 1. Identify and classify the product objectives
@@ -603,31 +610,31 @@ As the first three steps have been done, we will continue with the fourth step.
 
 #### 1. Identify engineering characteristics	
 
-The purpose of identifying engineering characteristics is to figure out measurable product attributes, which are directly related to customer attributes. This step requires some engineering knowledge. It's important that designers and engineers communicate extensively.
+The purpose of identifying engineering characteristics is to define measurable product attributes that directly relate to customer needs. This step requires engineering knowledge and close communication between designers and engineers.
 
 For our project, the identified characteristics are,
 
-* The choices of waterproof materials and the related techniques to process them
-* The choices of materials around the region of detectors
-* The effective area of the detectors
-* The maximum amount of detectors required
-* The maximum sound volume required for activating the device
-* The maximum time it takes for starting the game
-* The time it takes to display the result of the game
-* The time between displaying the result of the game and displaying the alarm message to indicate the user should leave
-* The times a player willing to play the same game
-* The integration of all the components of the device
-* The time for automatically switching off and turning on the device
+* Waterproof materials and the techniques used to process them
+* Materials used around the detectors
+* Effective detection area
+* Maximum number of detectors
+* Sound level required to activate the device
+* Maximum time to start the game
+* Time required to display the game result
+* Delay between displaying the result and displaying a message prompting the user to leave
+* Number of times a player is willing to play the same game
+* Integration of all device components
+* Times at which the device automatically switches off and on
 
 #### 2. Map engineering characteristics to customer attributes	
 
-Below is the house of quality. The columns are the identified engineering characteristics, the rows are the customer attributes. Here we can clearly see how the engineering characteristics influence the customer attributes. If a engineering characteristic has no influence on customer attributes, it should not be listed in the table.
+The House of Quality below lists engineering characteristics in its columns and customer attributes in its rows. It shows how the engineering characteristics affect customer attributes. Characteristics that do not affect any customer attribute should not be included.
 
 ![](/Image//Map%20engineering%20characteristics%20to%20customer%20attributes.jpg)
 
 &#x2713;&#x2713; stands for strong relevance; &#x2713; stands for relevance; X stands for weak relevance; XX stands for no relevance; &#x2191; stands for ascend; &#x2193; stands for descend. 
 
-For example, the more detectors are implemented, the larger the effective area, hence the higher the sensitivity of the device. However, this requires an additional work for modifying the existing structure. It is more difficult to manufacture, reduces the waterproofness and requires more effort for cleaning after installed in the toilet.
+For example, adding detectors increases the effective detection area and therefore the device's sensitivity. However, it also requires more modification to the existing structure, makes manufacturing more difficult, may reduce waterproofing, and makes the device harder to clean after installation.
 
 #### 3. Document engineering interrelationships	
 
@@ -637,13 +644,13 @@ As the engineering characteristics may influence each other as well, we present 
 
 &#x2713;&#x2713; stands for strong relevance; &#x2713; stands for relevance; X stands for weak relevance; XX stands for no relevance; &#x2191; stands for ascend; &#x2193; stands for descend. 
 
-For example, if the area for detection is increased, more detector can be installed, the waiting time can be reduced.
+For example, increasing the detection area allows more detectors to be installed and can reduce the waiting time.
 
 #### 4. Identify units of measure and benchmark competitions	
 
-In the bottom of the house of quality, detailed product measures from different vendors are presented. First we identify units of measure, then analyze the product from each competitor. It is worth noting that none of the three products is superior than the other two in all measured features. 
+The bottom of the House of Quality presents detailed measurements for products from different vendors. First identify the units of measure, then evaluate each competitor's product. None of the three products is superior to the others in every measured feature.
 
-| | | Waterproof material and related processing techniques | The effective area of the detectors | The maximum amount of detectors required | The maximum sound volume required for activating the device | The maximum time it takes for starting the game | The time it takes to display the result of the game | The times a player willing to play the same game | The choices of materials around the region of detectors | The time between displaying the result of the game and displaying the alarm message to indicate the user should leave | The integration of all the components of the device | The time for automatically switching off and turning on the device |
+| | | Waterproof materials and processing techniques | Effective detection area | Maximum number of detectors | Sound level required to activate the device | Maximum time to start the game | Time to display the game result | Number of times a player is willing to replay the game | Materials used around the detectors | Delay before displaying the message prompting the user to leave | Integration of device components | Automatic switch-off and switch-on times |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | | | &#x2191; | &#x2191; | &#x2191; | &#x2193; | &#x2193; | &#x2193; | &#x2191; | &#x2191; | &#x2193; | &#x2191; | &#x2191; |
 | target measurement | Units of measure | mm<sup>2</sup> | mm<sup>2</sup> | Piece | dB | second | second | times | material | second | box | time |
@@ -653,11 +660,11 @@ In the bottom of the house of quality, detailed product measures from different 
 
 #### 5. Determine target technical performance measure	
 
-Before determining target technical performance measure, it's necessary to add three rows in the bottom of the house of quality: technical viability, evaluated value, evaluated cost. Technical viability is a subjective estimation of how difficult it is to realize the designed device features; Evaluated cost is also a subjective estimation, which is related to technical viability; Evaluated value represents how important are the designed features for customers. This evaluation is achieved from the following analysis, 
+Before determining the target technical performance measures, add three rows to the bottom of the House of Quality: technical feasibility, estimated value, and estimated cost. Technical feasibility is a subjective estimate of how difficult it will be to implement the design features. Estimated cost is also subjective and related to technical feasibility. Estimated value represents the importance of the features to customers. The value is calculated as follows:
 
     Evaluated value = product objective X identification (√√) + product objective X identification (XX)
 
-After the analysis, target technical performance measure can be determined. Note that the house of quality is just a tool for collecting information. The final decisions should be made by the team after extensive discussions. Note that the contents of the house of quality are interrelated in different dimensions, special attention should be paid on not falling into endless iterated discussions. 
+After this analysis, the target technical performance measures can be determined. The House of Quality is a tool for organizing information; the team should make final decisions after thorough discussion. Because its contents are interrelated, take care to avoid endless cycles of reconsideration.
 
 ![](/Image/Determine%20target%20technical%20performance%20measure.jpg)
 
@@ -669,164 +676,165 @@ After analyzing the house of quality, the resulting primary requirements are lis
 
 | | |
 | --- | --- |
-| OR13 | The area of the waterproof material should not exceed 80mm<sup>2</sup> |
-| OR14 | The effective area of the detectors should be at least 120mm<sup>2</sup> |
-| OR15 | The maximum number of detectors should be at least 5 |
-| OR16 | The maximum sound volume required for activating the device should be at most 40dB |
-| OR17 | The maximum time it takes for starting the game should be no more than 3 seconds |
-| OR18 | The time it takes to display the result of the game should be at most 0.1 second | 
-| OR19 | The times a player willing to play the same game is 3 | 
-| OR20 | The material around the region of detectors should be plastic |
-| OR21 | The time between displaying the result of the game and displaying the alarm message to indicate the user should leave should be 8 seconds |
-| OR22 | The integrated components of the device should be no more than 3 boxes |
-| OR23 | The device should automatically switch off at 1 AM and turn on at 7 AM |
+| OR13 | The area covered by waterproof material should not exceed 80 mm<sup>2</sup> |
+| OR14 | The detectors should cover an area of at least 120 mm<sup>2</sup> |
+| OR15 | At least five detectors should be installable |
+| OR16 | The sound level required to activate the device should not exceed 40 dB |
+| OR17 | The game should start within 3 seconds |
+| OR18 | The game result should appear within 0.1 seconds | 
+| OR19 | A player should be able to play the same game at least three times | 
+| OR20 | The material around the detectors should be plastic |
+| OR21 | The message prompting the user to leave should appear 8 seconds after the game result |
+| OR22 | The device's components should fit within no more than three enclosures |
+| OR23 | The device should switch off automatically at 1 a.m. and on at 7 a.m. |
 
 ### ii. Collect and rationalize system-level requirements	
 
-Through the analysis of the use cases, we get the functional requirements. Through the analysis of the house of quality, we get the primary requirements. Now is time to combine the two. Requirements that are duplicated, unclear or limits the design should be removed from the final list. The result is presented below
+The use-case analysis produced the functional requirements, and the House of Quality produced the primary requirements. Now combine them. Remove duplicated or unclear requirements and any that unnecessarily constrain the design. The resulting list is shown below.
 
 | No. | Requirements |
 | --- | --- | 
-| OR1 | The device can display ad when idling |
-| OR2 | The device can receive the ad to be displayed |
-| OR3 | The device can detect approaching human being | 
+| OR1 | The device can display advertisements while idle |
+| OR2 | The device can receive advertisements for display |
+| OR3 | The device can detect an approaching person | 
 | OR4 | The device can display game instructions | 
-| OR5 | The device can detect the sound of human being | 
-| OR6 | The device can count down to start the game | 
-| OR7 | The device can detect fluid | 
-| OR8 | The device can interact with the user based on the pressure and direction of the fluid | 
+| OR5 | The device can detect a person's voice | 
+| OR6 | The device can count down to the start of the game | 
+| OR7 | The device can detect liquid | 
+| OR8 | The device can interact with the user based on the liquid's pressure and direction | 
 | OR9 | The device can calculate and display the result of the game | 
-| OR10 | The device can display the message to suggest that the user shall finish using the toilet as soon as possible |
-| <s> OR11 </s> | <s> The system switches to a power saving mode during night </s> | 
-| <s> OR12 </s> | <s> The system can wake up automatically in the morning  </s> |
-| OR13 | The area of the waterproof material should not exceed 80mm<sup>2</sup> |
-| OR14 | The effective area of the detectors should be at least 120mm<sup>2</sup> |
-| OR15 | The maximum number of detectors should be at least 5 |
-| OR16 | The maximum sound volume required for activating the device should be at most 40dB |
-| OR17 | The maximum time it takes for starting the game should be no more than 3 seconds |
-| OR18 | The time it takes to display the result of the game should be at most 0.1 second | 
-| OR19 | The times a player willing to play the same game is 3 | 
-| <s> OR20 </s> | <s> The material around the region of detectors should be plastic </s> |
-| OR21 | The time between displaying the result of the game and displaying the alarm message to indicate the user should leave should be 8 seconds |
-| OR22 | The integrated components of the device should be no more than 3 boxes |
-| OR23 | The device should automatically switch off at 1 AM and turn on at 7 AM |
+| OR10 | The device can display a message prompting the user to finish and leave when the urinal has been occupied for too long |
+| <s> OR11 </s> | <s> The system can switch to power-saving mode at night </s> | 
+| <s> OR12 </s> | <s> The system can wake automatically in the morning </s> |
+| OR13 | The area covered by waterproof material should not exceed 80 mm<sup>2</sup> |
+| OR14 | The detectors should cover an area of at least 120 mm<sup>2</sup> |
+| OR15 | At least five detectors should be installable |
+| OR16 | The sound level required to activate the device should not exceed 40 dB |
+| OR17 | The game should start within 3 seconds |
+| OR18 | The game result should appear within 0.1 seconds | 
+| OR19 | A player should be able to play the same game at least three times | 
+| <s> OR20 </s> | <s> The material around the detectors should be plastic </s> |
+| OR21 | The message prompting the user to leave should appear 8 seconds after the game result |
+| OR22 | The device's components should fit within no more than three enclosures |
+| OR23 | The device should switch off automatically at 1 a.m. and on at 7 a.m. |
 
-Requirement 11, 12 and 23 are duplicated, requirement 20 limits the design, therefore some of them are removed from the list.
+Requirements 11, 12, and 23 are duplicates, while requirement 20 unnecessarily constrains the design. The duplicate requirements and requirement 20 are therefore removed from the final list.
 
 ## c) Identify the customer value proposition	
 
-The next step is to reinspect the product from the perspective of customers. It is similar to the analysis of the task list. Customer proposals are not merely a simple list of system characteristics. They clearly indicate the advantage of the product to be designed over the existing products on the market. If no advantage can be established, the project should be ceased. The product concept, functional requirements and technical performance measure should be redone. The customer proposal for our project is,
+Next, review the product from the customers' perspective. A customer value proposition is more than a list of system characteristics: it explains how the proposed product is better than existing products on the market. If no advantage can be established, reconsider the project and revise the product concept, functional requirements, and technical performance measures. The value proposition for this project is:
 
-#### Customer proposal for toilet interactive gaming project
-* Comparing to SEGA, we will implement more detectors, increase the effective area, hence improve the user experience. 
-* Comparing to the Indian vendor, we will implement less detectors to reduce the difficulty for manufacture. 
-* Comparing to the British vendor, the functions are similar. However, we will choose different material with a different appearance. 
+#### Customer value proposition for the interactive urinal gaming project
 
-What's more, our product aims to provide better user experience, such as more interesting games, better waterproofness, faster reaction etc.
+* Compared with SEGA's product, ours will use more detectors to increase the effective detection area and improve the user experience.
+* Compared with the Indian product, ours will use fewer detectors to simplify manufacturing.
+* Compared with the British product, ours will offer similar functions but use different materials and have a different appearance.
 
-Note that till now we haven't estimated the cost. As it is a tailored product, the cost can be estimated after receiving customer's orders.
+In addition, our product aims to provide a better user experience through more engaging games, improved waterproofing, faster responses, and other features.
+
+Note that the cost has not yet been estimated. Because this is a customized product, the cost can be estimated after receiving a customer's order.
 
 # 3. Explore the design space	
 
-During the design stage, the team may encounter varies pitfalls. For example, the team has only one backup plan; the design is dominated by the most confident person in the team; only one or two members participate in the design while the rest are excluded from the process; the team can not find other useful concepts; the team failed to scrutinize the solution as a whole; the team failed to integrate promising plans, etc. In a nutshell, these pitfalls will appear if not all the team members participate in the process, being active and creative. 
+During the design stage, teams may encounter various pitfalls. For example, the team may have only one backup plan; the most confident member may dominate the design; only one or two members may participate while the others are excluded; the team may fail to find useful alternative concepts, evaluate the proposed solution as a whole, or combine promising ideas. These pitfalls are more likely when not all team members participate actively and creatively.
 
-The key point here is that the whole team should spend plenty of time on looking for all kinds of possible designs. It's important that all members participate in the process actively. 
+The whole team should spend sufficient time exploring possible designs, and every member should participate actively.
 
 ## a) Discover concepts	
 
 ### i. Clarify the problem and decompose the functions	
 
-Before looking for creative solutions, first we need to analyze the problems. As we have already analyzed the main functions and come up with the functional requirements list, this will be a good starting point for further exploration. We should be careful not confusing main functions with constraints. Main functions are what the system should perform to accomplish the task; Constraints are requirements for how the system perform the main functions. Here we start with the behaviour description. We copy the table of the behaviour description here, and perform a more detailed analysis. As time for development is limited, more efforts should be spent on being creatively looking for solutions that can satisfy customer's requirements. 
+Before searching for creative solutions, analyze the problem. The main functions and functional requirements identified earlier provide a good starting point. Do not confuse functions with constraints: functions describe what the system must do to accomplish its task, while constraints specify how it must do so. Begin with the behaviour description, then analyze it in greater detail. Because development time is limited, focus effort on creatively finding solutions that meet customer requirements.
 
 | No. | Requirements | Function name |
 | --- | --- | --- |
-| OR1 | The device can display ad when idling | Ad display |
-| OR2 | The device can receive the ad to be displayed | Message receiving |
-| OR3 | The device can detect approaching human being | Body detection |
+| OR1 | The device can display advertisements while idle | Advertisement display |
+| OR2 | The device can receive advertisements for display | Message receiving |
+| OR3 | The device can detect an approaching person | Body detection |
 | OR4 | The device can display game instructions | Instruction display |
-| OR5 | The device can detect the sound of human being | Sound detection |
-| OR6 | The device can count down to start the game | Countdown |
-| OR7 | The device can detect fluid | Fluid detection |
-| OR8 | The device can interact with the user based on the pressure and direction of the fluid | Pressure and direction detection |
+| OR5 | The device can detect a person's voice | Sound detection |
+| OR6 | The device can count down to the start of the game | Countdown |
+| OR7 | The device can detect liquid | Liquid detection |
+| OR8 | The device can interact with the user based on the liquid's pressure and direction | Pressure and direction detection |
 | OR9 | The device can calculate and display the result of the game | Result display |
-| OR10 | The device can display the message to suggest that the user shall finish using the toilet as soon as possible | Leaving message display |
-| <s> OR11 </s> | <s> The system switches to a power saving mode during night </s> | <s> Power saving mode </s> |
-| <s> OR12 </s> | <s> The system can wake up automatically in the morning </s> | <s> Automatically waking up </s> |
+| OR10 | The device can display a message prompting the user to finish and leave when the urinal has been occupied for too long | Leaving message display |
+| <s> OR11 </s> | <s> The system can switch to power-saving mode at night </s> | <s> Power-saving mode </s> |
+| <s> OR12 </s> | <s> The system can wake automatically in the morning </s> | <s> Automatic wake-up </s> |
 
-Next we preform more detail analysis on user's behaviour. Sentences with bold letters indicates where we can potentially be creative. 
+Next, analyze the user's behaviour in greater detail. Bold text identifies areas where creative solutions may be possible.
 
 | Operator | System |
 | --- | --- | 
 | An adult male will use the toilet | Interactive urinal device |
 | The adult male approaches the toilet | |
-| | ** The system detects approaching human being ** |
-| | ** The system displays instructions ** |
+| | **The system detects an approaching person** |
+| | **The system displays instructions** |
 | The adult male confirms readiness by sound | |
 | | The system detects the sound |
-| | ** The system converts the sound to signals for processing ** |
+| | **The system converts the sound into signals for processing** |
 | | The system counts down to start the game |
 | The adult male starts to use the toilet | |
 | | The system detects fluid(urine) |
-| | ** The system converts the fluid pressure to signals, produce feedback, and interact with the user through the game ** |
-| | ** The system detects the direction of the fluid flow ** |
-| | ** The system converts the fluid direction to signals, produce feedback, and interact with the user through the game ** |
-| | ** The system counts the time and generate feedback ** |
+| | **The system converts liquid pressure into signals, generates feedback, and interacts with the user through the game** |
+| | **The system detects the direction of the liquid flow** |
+| | **The system converts the direction of the liquid flow into signals, generates feedback, and interacts with the user through the game** |
+| | **The system tracks the elapsed time and generates feedback** |
 | The adult male finishes using the toilet | |
 | | The system shows the result |
 | The adult male leaves | |
-| | The system displays messages indicating the adult male to leave |
+| | The system displays a message prompting the user to leave |
 
-**End state: the system is idle and displays ad** 
+**End state: The system is idle and displays an advertisement.**
 
 ### ii. Brainstorm and research	
 
-Now the team should look for backup plans. As far as a problem can be solved by a backup plan, it doesn't matter if the plan has defect or not practically viable. The team should be more creative than being realistic. The team can try different methods such as brainstorm, asking for expert opinions, collecting information on the internet, searching for patents etc. The team should look for as many solutions as possible. Table below presents possible solutions for our project.
+Next, the team should explore alternative solutions. At this stage, ideas do not need to be flawless or immediately practical; prioritize creativity over feasibility. Use methods such as brainstorming, consulting experts, researching online, and searching patents. The goal is to generate as many possible solutions as possible. The table below lists some options for this project.
 
-| The system detects approaching human being | The system converts the sound to signals for processing | The system converts the fluid pressure to signals, produce feedback, and interact with the user through the game | The system detects the direction of the fluid flow | The device displays instructions | The device processes signals and generates feedback | Game |
+| The system detects an approaching person | The system converts sound into signals for processing | The system converts liquid pressure into signals, generates feedback, and interacts with the user through the game | The system detects the direction of liquid flow | The device displays instructions | The device processes signals and generates feedback | Game |
 | --- | --- | --- | --- | --- | --- | --- |
-| Infrared detector | Microphone | Liquid pressure detector | Ball shape multi-points detector | CRT | PC | QA |
-| Ultrasonic detector | Sound detector | Liquid volume detector | Ellipse shape multi-points detector | LCD | Embedded system | C# | 
-| Human body motion detector | | Accelerometer | Rectangular shape multi-points detector | | Mini PC | Java |
-| Gravity sensor | | Temperature sensor | Cubic shape multi-points detector | | Embedded system + PC | Unity 3D | 
+| Infrared detector | Microphone | Liquid-pressure detector | Spherical multipoint detector | CRT | PC | QA |
+| Ultrasonic detector | Sound detector | Liquid-volume detector | Elliptical multipoint detector | LCD | Embedded system | C# | 
+| Human-motion detector | | Accelerometer | Rectangular multipoint detector | | Mini PC | Java |
+| Gravity sensor | | Temperature sensor | Cubic multipoint detector | | Embedded system + PC | Unity 3D | 
 | Electro-optical sensor | | | | | | Python |
 
 ### iii. Organize concept fragments	
 
-The next step is to sort out the solutions, prepare them in order and form a concept category tree. Here we present the tree using the table below
+Next, organize the solutions into categories and arrange them in a concept tree. The table below illustrates this structure.
 
 ![](/Image/Organize%20concept%20fragments.jpg)
 
 ### iv. Prune and expand	
 
-The advantage of using the tree structure is its ease for pruning and expanding. For example, categories that are not environmentally friendly can be removed from the tree. The resulting table is listed below
+The tree structure makes it easy to remove or add options. For example, environmentally unfriendly categories can be removed. The resulting table is shown below.
 
 ![](/Image/Prune%20and%20expand.jpg)
 
-We cut off the following elements in the table:
-- the motion detection device, because it is too expensive. 
-- gravity sensitive device, because it is difficult to install.
-- photoelectric sensor, because its sensitivity will be largely reduced when blocking by other objects.
-- 3D irregular multi-points detector, because it is difficult to manufacture due to its special shape.
-- accelerometer, because it is not commercially available at the moment.
-- temperature sensor, because its responding time is too long, and it is subject to the environment.
-- CRT display, because it is out of date.
-- normal PC, because it is not easy to control external hardwares.
-- embedded system, because it's video capability is not good enough.
-- QA, because it's not suitable for interactive games in toilets
-- Java, because no experienced java programmer in the company.
+The following options are removed from consideration:
+
+* Motion detectors, because they are too expensive.
+* Gravity sensors, because they are difficult to install.
+* Photoelectric sensors, because their sensitivity can be greatly reduced when objects obstruct them.
+* Irregular 3D multipoint detectors, because their unusual shape makes them difficult to manufacture.
+* Accelerometers, because they are not commercially available at the time of writing.
+* Temperature sensors, because their response time is too long and they are affected by the environment.
+* CRT displays, because they are obsolete.
+* Standard PCs, because controlling external hardware with them is difficult.
+* Embedded systems, because their video capabilities are insufficient.
+* QA, because it is unsuitable for interactive restroom games.
+* Java, because the company has no experienced Java programmers.
 
 ## b) Explore concepts	
 
-Through the above analysis we get possible resolutions by combining the remaining elements in the table.
-We list some of the combinations in the table below.
+The remaining elements can be combined to generate possible solutions. Some combinations are listed below.
 
 ### i. Combine concept fragments	
 
-For our project, Detect human approaching(2 solutions) * Detect sound(2 solutions) * Detect fluid direction * Detect fluid(3 solutions) * Display(1 solution) * Processor(2 solutions) * Game(3 solutions) = 144 solutions. 
+For this project, the combinations yield 144 possible solutions: 2 ways to detect an approaching person × 2 ways to detect sound × 1 way to detect liquid direction × 3 ways to detect liquid × 1 display option × 2 processors × 3 game options.
 
 ### ii. Generate integrated concepts	
 
-From the above combinations, we can choose the best solution to complete the design. The choices for each module are presented below.
+From these combinations, we can select the best options for the design. The alternatives for each module are shown below.
 
 ![](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/blob/master/Image/detect%20people.jpg)
 
@@ -862,9 +870,9 @@ Data processing unit: Raspberry Pi, Pcduino, Arduino + PC
 
 ![](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/blob/master/Image/computer.jpg)
 
-## c) Identify subsystem	
+## c) Identify subsystems
 
-Now we have done enough analysis to generate a complete solution. Before that, we shall summarize all the remaining solutions. Here subsystems are identified by grouping components with same functions together (See the table below). Note that if we had done this at an early stage, we might be limited by the first design during the analysis. Now we have produced enough possible solutions, we can combine different components to see if we can get creative results. 
+The analysis has produced enough options to develop a complete solution. Before doing so, summarize the remaining alternatives and identify subsystems by grouping components with similar functions, as shown below. Identifying subsystems too early could constrain the analysis to the first design considered. Now that a range of alternatives has been explored, different components can be combined to produce creative solutions.
 
 | Detect human approaching | | Detect sound | Detect fluid direction | | Detect fluid(urine) | Display | Processor | Game |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -872,7 +880,7 @@ Now we have done enough analysis to generate a complete solution. Before that, w
 | | | | | | Liquid volume detector | | Embedded system + PC | Unity3D |
 | | | | | | Transmission speed sensor | | | Python |
 
-The subsystems are identified as follows
+The identified subsystems are:
 
 - Body detection
 - Sound detection
@@ -883,15 +891,15 @@ The subsystems are identified as follows
 
 # 4. Optimize design choices	
 
-The team shall decide which solution to choose. Note that sometimes the discussion may fall into an endless circle, plan A is better than plan B, plan B is better than plan C, plan C is better than plan A. Considering all the influencing factors at the same time is rather difficult.
+The team must decide which solution to select. Discussions can sometimes become circular—for example, when plan A seems better than plan B, plan B better than plan C, and plan C better than plan A. It can be difficult to consider all the relevant factors at once.
 
-Weighing analysis is an effective way to tackle the dilemma mentioned above. It combines different factors to find the optimal solution based on convincible reasons. Problem illustration and primary data table can be used as input for setting the baseline for choosing the optimum design. The progress of the weighing analysis should be documented. The plan shall be modified when environment or situation changes.
+Weighted analysis is an effective way to address this dilemma. It combines different factors to identify the best solution based on defensible reasoning. Problem descriptions and preliminary data tables can help establish a baseline for selecting a design. Document the analysis and revise it when circumstances change.
 
 ## a) Select concepts	
 
 ### i. Identify alternatives	
 
-First we copy the table of all possible solutions here.
+First, reproduce the table of possible solutions.
 
 | Detect human approaching | | Detect sound | Detect fluid direction | | Detect fluid(urine) | Display | Processor | Game |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -901,104 +909,104 @@ First we copy the table of all possible solutions here.
 
 ### ii. Identify attributes	
 
-Base on the product objectives we obtained previously, we can perform the weighing analysis. Product objectives are product decision attributes. Not all the product objectives will be covered by the final complete design. 
+The product objectives identified earlier provide the decision attributes for the weighted analysis. The final design may not address every objective.
 
-When qualifying either of the two conditions, the product attribute can be neglected.
+An attribute can be excluded if either of the following conditions applies:
 
-* the product attribute is same in different candidate solutions.
+* The attribute is the same across all candidate solutions.
 
-* the product attribute is different in different candidate solutions, but it is strongly related to other product attributes.
+* The attribute differs across candidates but is strongly correlated with other product attributes.
 
-Below are the product attributes we have developed previously. 
+The product attributes identified earlier are:
 
-Product objective: Waterproof, Easiness to manufacture, Sensitivity during the game, Game is fun to play, Display alert message to suggest that the user should leave, Pregame sensitivity, Postgame sensitivity, Easiness to clean, Modification to the existing structure, Easiness to maintain, Robustness against cleaning agents, Automatically shot down in the night / turn on in the morning
+Waterproofing; ease of manufacture; sensitivity during the game; game enjoyment; displaying a message prompting the user to leave; pre-game sensitivity; post-game sensitivity; ease of cleaning; modifications to the existing structure; ease of maintenance; resistance to cleaning agents; and automatic shutdown at night and startup in the morning.
 
-First we remove the product objectives that are not related to the design, such as the game is fun to play (it is the objective of game designing, which shall be considered later), Display alert message to suggest that the user should leave (this is strongly related to other functions such as the sensitivity of the device), combine the before and post game sensitivity as one - game sensitivity, combine auto-switch off during night and auto-switch on during the day as one - energy saving. Energy saving is removed because it is not among the primary objectives. It will be added at a later stage. After the modification, the remaining product objectives are,
+First, remove objectives that do not relate to this design decision. For example, game enjoyment belongs to game design and will be considered later. The alert message is closely related to other functions, such as device sensitivity. Combine pre-game and post-game sensitivity into a single attribute, game sensitivity. Also combine automatic shutdown at night and startup during the day into energy saving. Energy saving is not a primary objective, so it will be considered later. The remaining product objectives are:
 
-* Waterproof
-* Easiness to manufacture
+* Waterproofing
+* Ease of manufacture
 * Sensitivity during the game
-* Modification to the existing structure
-* Easiness to clean
-* Robustness against cleaning agents
-* Easiness to maintain 
+* Modifications to the existing structure
+* Ease of cleaning
+* Resistance to cleaning agents
+* Ease of maintenance
 
 ### iii. Screen the alternatives	
 
-As we have many different solutions for the final design, we are in the selection phase. The selection is based on the value assignment and comparing method. First an arbitrary solution is chosen as reference, with its value set to 0. Solutions that are better than reference marked with +; worse solutions marked with -; solutions marked with 0 if it is comparable with the reference. The result for our project is presented in the table below. Here we cut off two elements: sound detector and LCD, because they are the only candidates. 
+Because the design has many possible solutions, it is now time to select among them. Use a value-assignment comparison: choose one solution as a reference and assign it a score of 0. Mark better alternatives with +, worse alternatives with −, and comparable alternatives with 0. The results for this project are shown below. The sound detector and LCD are not compared because each has only one candidate.
 
 ![](/Image/Screen%20the%20alternatives.jpg)
 
-From the above analysis we conclude that, the performance of ultrasonic and infrared detectors are comparable; flat multiple-points detector is better in the following aspects: waterproof, ease of manufacture, ease of cleaning, robustness, but it is less sensitive and less easy to maintain comparing to the ball shape detector; liquid pressure sensor are better than liquid speed detector and liquid volume detector; mini PC is better to maintain comparing to Arduino + PC; games designed by using Unity3D has a better quality, but usually they require more resource and hence less sensitive, therefore C# or Python will be selected in this stage. 
+The analysis suggests that ultrasonic and infrared detectors perform comparably. A flat multipoint detector is more waterproof, easier to manufacture and clean, and more robust than a spherical detector, but it is less sensitive and harder to maintain. A liquid-pressure sensor performs better than a liquid-speed or liquid-volume detector. A mini PC is easier to maintain than an Arduino-plus-PC setup. Games built with Unity3D are generally higher quality, but they require more resources and may respond more slowly; therefore, C# or Python will be considered at this stage.
 
 ### iv. Rate alternatives
 
-After the rough selection in the previous step, now we will perform more elaborated analysis. We evaluate the candidates with a score system: score 5 indicates that the alternative candidate is much better than the reference, score 3 represents the same, score 1 indicates that the alternative candidate is much worse than the reference. The results are presented in the table below, 
+After the preliminary screening, evaluate the remaining candidates in greater detail using a scoring system: 5 means an alternative is much better than the reference, 3 means it is equivalent, and 1 means it is much worse. The results are shown below.
 
 ![](/Image/Rate%20alternatives.jpg)
 
 ### v. Weigh the attributes	
 
-First we copy the results from the second chapter to here. As we can see, the sum of the factors does not equal to 100%, because they are just part of the over all project targets. 
+First, bring forward the results from Chapter 2. The weighting factors do not sum to 100% because these attributes represent only part of the overall project objectives.
 
-Here we adjust the results a bit by combining the during game sensitivity and after game sensitivity to one subject, game sensitivity. 
+Here, combine sensitivity during and after the game into one attribute: game sensitivity.
 
-| Waterproof | Easiness to manufacture | Game sensitivity | Pregame sensitivity | Easiness to clean | Modification to the existing structure | Easiness to maintain | Robustness against cleaning agents |
+| Waterproofing | Ease of manufacture | Game sensitivity | Pre-game sensitivity | Ease of cleaning | Modifications to the existing structure | Ease of maintenance | Resistance to cleaning agents |
 | --- | --- | --- | --- | --- | --- | --- | --- |
 | 0.2 | 0.1 | 0.175 | 0.075 | 0.06 | 0.05 | 0.05 | 0.04 |
 
 ### vi. Calculate weight and sort	
 
-Finally, we place the weighed attributes and candidates in one table and evaluate every candidates according to each attributes. The advantage of using this matrix is that it facilitates the discussion among team members. What's more, the document records the process of decision making, which can be displayed to the outsiders. The matrix after evaluation is shown below
+Finally, place the weighted attributes and candidate solutions in one matrix and score each candidate against every attribute. This matrix facilitates discussion among team members and documents the decision-making process for others to review. The completed matrix is shown below.
 
 ![](/Image/Calculate%20weight%20and%20sort.jpg)
 
 ### vii. Score and select alternatives	
 
-After analyzing the above matrix, we conclude that, we will choose the flat multi-point detector over the ball shape multi-point detector; choosing between ultra-sonic and infrared detector requires more analysis, or maybe we will try them both; choosing between mini pc and Arduino + pc also requires more analysis; we choose python over C# because python is more flexible. 
+The matrix suggests choosing the flat multipoint detector over the spherical multipoint detector. Further analysis is needed to choose between ultrasonic and infrared detectors; both could also be tested. The choice between a mini PC and an Arduino-plus-PC setup also requires more analysis. Python is preferred over C# because it is more flexible.
 
 ## b) Optimize parameters	
 
-Usually this step is performed in the design revision circle. Because our project here is relatively simple, instead of using discrete analysis like before, we analyze the alternatives continuously, i.e., for each alternative we study the design for every engineering characteristics and optimize the parameters. In chapter 2 we already worked out the technical requirements,
+This step is usually performed during design revisions. Because this project is relatively simple, we analyze alternatives continuously rather than using the discrete analysis applied earlier. For each alternative, we examine every engineering characteristic and optimize its parameters. The technical requirements developed in Chapter 2 are:
 
 | | |
 | --- | --- |
-| OR13 | The area of the waterproof material should not exceed 80mm<sup>2</sup> |
-| OR14 | The effective area of the detectors should be at least 120mm<sup>2</sup> |
+| OR13 | The area of the waterproof material should not exceed 80 mm<sup>2</sup> |
+| OR14 | The effective area of the detectors should be at least 120 mm<sup>2</sup> |
 | OR15 | The maximum number of detectors should be at least 5 |
-| OR16 | The maximum sound volume required for activating the device should be at most 40dB |
+| OR16 | The minimum sound level required to activate the device should be no more than 40 dB |
 | OR17 | The maximum time it takes for starting the game should be no more than 3 seconds |
-| OR18 | The time it takes to display the result of the game should be at most 0.1 second | 
-| OR19 | The times a player willing to play the same game is 3 | 
+| OR18 | The game result should be displayed within 0.1 seconds | 
+| OR19 | A player should be able to play the same game at least three times | 
 | OR20 | The material around the region of detectors should be plastic |
-| OR21 | The time between displaying the result of the game and displaying the alarm message to indicate the user should leave should be 8 seconds |
+| OR21 | The message prompting the user to leave should be displayed 8 seconds after the game result |
 | OR22 | The integrated components of the device should be no more than 3 boxes |
 | OR23 | The device should automatically switch off at 1 AM and turn on at 7 AM |
 
 
-From the house of quality we get the system variable and place them together with the subsystem variable in the new house of quality matrix. The new matrix has the same column vector as the old one, but the row vector consist of all the alternatives, instead of the technical performance measure. Same as before, √√ represents the two elements are strongly positively related, √ positively related, X negatively related, XX strongly negatively related. For our project, as the selection of sound detector has been fixed with no other alternatives, the requirements 16 are removed from the new house of quality matrix, so as 21 and 23 . The results are in the table below
+Use the House of Quality to identify system variables, then place them alongside subsystem variables in a new matrix. The columns remain the same as in the original matrix, but the rows now represent alternatives rather than technical performance measures. As before, √√ indicates a strong positive relationship, √ a positive relationship, X a negative relationship, and XX a strong negative relationship. Because the sound detector has already been selected and has no alternatives, requirement 16 is omitted from this matrix, as are requirements 21 and 23. The results are shown below.
 
 ![](/Image/Optimize%20parameters.jpg)
 
-Now is time to discuss with experts in the team extensively on specific designs, such as 3D modeling, finite element method analysis, estimating the amount of code to be written etc. When the amount of design variable is lager than the amount of requirements, the difference between the two is called design freedom. When setting one design variable, other design variables can be adjusted correspondingly according to time, cost etc. Sometimes, it's necessary to optimize different design variables according to certain constraints or limits. For some designs demos can be built to test their viability.
+Next, discuss specific design options with the team's experts, including 3D modeling, finite-element analysis, and estimates of the amount of code required. When there are more design variables than requirements, the difference is called design freedom. When one design variable is set, others can be adjusted in response to factors such as time and cost. Sometimes, several design variables must be optimized together within defined constraints. Prototypes can be built to test the feasibility of some designs.
 
-For our project, comparing to a mini PC, a normal PC has better performance. In the case of designing the game using an advanced game engine, normal PC is a better choice. On the other hand, there are many highly developed python libraries for gaming development. 
+For this project, a standard PC offers better performance than a mini PC and is preferable if the game uses an advanced game engine. On the other hand, Python has many mature libraries for game development.
 
 ### i. Define the product family	
 
-Now we have collected many alternatives. Through the previous optimization steps, we get different combinations which serves different market. All the combinations composite the product family. They are developed from the same prototype, share many components, facilities and even producing process. For our product the device can provide simple games for children, and more complicated games for adults.
+We have now identified many alternatives. The optimization steps produce combinations suited to different markets; together, these combinations form a product family. Products in the family share a common prototype, many components, facilities, and production processes. For example, this device could offer simple games for children and more complex games for adults.
 
 # 5. Develop the architecture	
 
-For a simple project whole designing task can be finished by one person. While for a complicated project with multiple people or even multiple teams involved in the task, communication between different parties is more than important. This chapter will focus on describing the system language, i.e., separate the product into subsystem and comprehensively describe the relation between them. The most important part is **the interface** of the subsystems. Here we use the behaviour-function-structure method. 
+One person can complete the design of a simple project. A complex project involving several people or teams, however, requires effective communication. This chapter describes the system architecture: how to divide the product into subsystems and describe the relationships between them. The interfaces between subsystems are especially important. Here we use the behaviour-function-structure method.
 
 ## a) Design the behaviour	
 
-The analysis performed previously is mainly focused on the system structure. Now we will describe the system behaviour. Function analysis, control and verification are all based on system behaviour. 
+The previous analysis focused mainly on system structure. We now describe system behaviour, which underpins functional analysis, control, and verification.
 
 ### i. Review use cases, context, and functional requirements	
 
-The use cases summarized in the first chapter is presented below
+The use cases summarized in Chapter 1 are presented below.
 
 | Use case | Priority |
 | --- | --- |
@@ -1010,10 +1018,10 @@ The use cases summarized in the first chapter is presented below
 | When the toilet is occupied for too long, the game shall cease and a message shall be displayed on the screen to suggest that the user shall finish using the toilet as soon as possible | High |
 | A technician fixes the device | Medium |
 | Secondary use case | |
-| The system switches to a power saving mode during night | High |
-| The system can wake up automatically in the morning | High |
+| The system switches to power-saving mode at night | High |
+| The system wakes automatically in the morning | High |
 
-The context has also been analyzed in the first chapter, which contains the relation between the system and the context, the system range, and the interface between the system and context. The table is presented below
+Chapter 1 also analyzed the context, including the system's relationship with its surroundings, the system boundary, and the interfaces between the system and its context. The context matrix is reproduced below.
 
 | Is related to | Adult male | Gaming device | Body detector | Sound detector | Fluid detector | Result of the game |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1024,22 +1032,22 @@ The context has also been analyzed in the first chapter, which contains the rela
 | Fluid detector | `detects` | `is inside` | | | | |
 | Result of the game | `is seen by` | `is inside` | | | | |
 
-What's more, in the first chapter we have worked out the functional requirements too. The table is presented below. Note that it is necessary to satisfy the requirements, but that is not adequate. Even if all the requirements are satisfied, it is not guaranteed that the project will be successful. It's important to combine all the features, run the system and check its behaviour. 
+Chapter 1 also established the functional requirements, which are listed below. Satisfying the requirements is necessary, but not sufficient to guarantee success. It is also important to integrate the features, run the system, and evaluate its behaviour.
 
 | No. | Requirements |
 | --- | --- | 
-| OR1 | The device can display ad when idling |
-| OR2 | The device can receive the ad to be displayed |
-| OR3 | The device can detect approaching human being | 
+| OR1 | The device can display advertisements while idle |
+| OR2 | The device can receive advertisements for display |
+| OR3 | The device can detect an approaching person | 
 | OR4 | The device can display game instructions | 
-| OR5 | The device can detect the sound of human being | 
-| OR6 | The device can count down to start the game | 
-| OR7 | The device can detect fluid | 
-| OR8 | The device can interact with the user based on the pressure and direction of the fluid | 
+| OR5 | The device can detect a person's voice | 
+| OR6 | The device can count down to the start of the game | 
+| OR7 | The device can detect liquid | 
+| OR8 | The device can interact with the user based on the liquid's pressure and direction | 
 | OR9 | The device can calculate and display the result of the game | 
-| OR10 | The device can display the message to suggest that the user shall finish using the toilet as soon as possible |
-| <s> OR11 </s> | <s> The system switches to a power saving mode during night </s> | 
-| <s> OR12 </s> | <s> The system can wake up automatically in the morning  </s> |
+| OR10 | The device can display a message prompting the user to finish and leave when the urinal has been occupied for too long |
+| <s> OR11 </s> | <s> The system can switch to power-saving mode at night </s> | 
+| <s> OR12 </s> | <s> The system can wake automatically in the morning </s> |
 
 Through the analysis of the house of quality we obtained technical performance measures. They are neglected here, because they have no influence on the description of system behaviour. In chapter three we have figured out all the subsystems, which are listed below,
 
@@ -1050,119 +1058,120 @@ Through the analysis of the house of quality we obtained technical performance m
 - Data processing
 - Game
 
-Till now we have gathered all we need for the next step.
+At this point, we have gathered the information needed for the next step.
 
 ### ii. Map behaviours to subsystems	
 
-The first step of behaviour design is to describe behaviours at the system level. As we have analyzed behaviours in chapter 1, here we perform more detailed analysis. We use running description template to describe the system behaviour. It follows a single thread, starting from the beginning of the interaction between the user and the device to the end state of the system. The the user behaviour, which generates input information, is listed on the left of the template; the response of the system is on the right. If the interaction process involves more than one subsystem, it will be analyzed one by one according to the signal flow. The template contains three parts: initial state, behaviour analysis, end state. 
+The first step in designing behaviour is to describe it at the system level. Although Chapter 1 already analyzed the behaviour, here we examine it in more detail using a running-description template. The template follows one thread from the beginning of the user-device interaction to the system's end state. User actions, which generate input, appear on the left; system responses appear on the right. If an interaction involves several subsystems, analyze them in signal-flow order. The template has three parts: initial state, behaviour analysis, and end state.
 
-**An adult male plays the game**
+**An adult man plays the game**
 
-**Initial state: the system is idle and displays ad**
+**Initial state: The system is idle and displays an advertisement.**
 
 **Interactive Urinal Device**
 
-| An adult male will use the toilet (operator) | Body detection subsystem | Sound detection subsystem | Liquid detection subsystem | Data processing subsystem | Game subsystem | Display subsystem |
+| An adult man uses the urinal (operator) | Body-detection subsystem | Sound-detection subsystem | Liquid-detection subsystem | Data-processing subsystem | Game subsystem | Display subsystem |
 | --- | --- | --- | --- | --- | --- | --- |
-| The adult male approaches the toilet | | | | | | |
-| | The system detects human being nearby | | | | | |
+| The adult man approaches the urinal | | | | | | |
+| | The system detects a person nearby | | | | | |
 | | | | | The system processes the signal | | |
 | | | | | | | The system displays instructions |
-| The adult male confirms readiness by sound | | | | | | |
+| The adult man confirms readiness with a sound | | | | | | |
 | | | The system detects the sound | | | | |
 | | | | | The system processes the sound signal | | |
 | | | | | | | The system counts down to start the game |
-| The adult male starts to use the toilet | | | | | | |
-| | | | The system detects fluid | | | |
-| | | | | The system processes the fluid pressure signal | | |
-| | | | | | The system performs the calculation based on the signal  | |
-| | | | | | | The system reacts to the adult male through the game based on the calculation |
-| | | | The system detects the direction of the fluid | | | |
-| | | | | The system processes the fluid direction signal | | |
-| | | | | | The system performs the calculation based on the signal  | |
-| | | | | | | The system reacts to the adult male through the game based on the calculation |
-| The adult male finishes using the toilet | | | | | | |
-| | | | | The system processes the fluid pressure signal | | |
-| | | | | | The system performs the calculation based on the signal  | |
-| | | | | | | The system reacts to the adult male through the game based on the calculation |
-| The adult male keeps occupying the toilet | | | | | | |
-| | The system detects the same person occupying the toilet | | | | | |
+| The adult man begins using the urinal | | | | | | |
+| | | | The system detects liquid | | | |
+| | | | | The system processes the liquid-pressure signal | | |
+| | | | | | The system calculates a response based on the signal | |
+| | | | | | | The system responds to the user through the game |
+| | | | The system detects the direction of the liquid flow | | | |
+| | | | | The system processes the liquid-direction signal | | |
+| | | | | | The system calculates a response based on the signal | |
+| | | | | | | The system responds to the user through the game |
+| The adult man finishes using the urinal | | | | | | |
+| | | | | The system processes the liquid-pressure signal | | |
+| | | | | | The system calculates a response based on the signal | |
+| | | | | | | The system responds to the user through the game |
+| The adult man continues occupying the urinal | | | | | | |
+| | The system detects that the same person remains at the urinal | | | | | |
 | | | | | The system processes the signal | | |
-| | | | | | | The system displays messages indicating the adult male to leave |
+| | | | | | | The system displays a message prompting the user to leave |
 
-**End state: the system is idle and displays ad** 
+**End state: The system is idle and displays an advertisement.**
 
 ### iii. Identify messages, triggers, and interfaces	
-Different subsystems provide different functions, which are triggered by different activities or events. Therefore we insert interfaces (between a subsystem and the context, or different subsystems) in the above template. All the interfaces are marked as grey in the template. For electronic and mechanic systems or software, it's easy to identify interfaces, as they need to response to signals, messages or function calls. The updated template is presented below,
+Different subsystems provide different functions, triggered by different activities or events. Add interfaces between each subsystem and its context, and between subsystems, to the template above. The interfaces are shaded grey. In electronic, mechanical, and software systems, interfaces are often easy to identify because they respond to signals, messages, or function calls. The updated template is shown below.
 
-| An adult male will use the toilet (operator) | Body detection subsystem | Sound detection subsystem | Liquid detection subsystem | Data processing subsystem | Game subsystem | Display subsystem |
+| An adult man uses the urinal (operator) | Body-detection subsystem | Sound-detection subsystem | Liquid-detection subsystem | Data-processing subsystem | Game subsystem | Display subsystem |
 | --- | --- | --- | --- | --- | --- | --- |
-| The adult male approaches the toilet | | | | | | |
-| `Event signal (Signal of human body)` | | | | | | |
-| | The system detects human being nearby | | | | | |
-| | `Event signal (Human body detection signal)` | | | | | |
+| The adult man approaches the urinal | | | | | | |
+| `Event signal (person nearby)` | | | | | | |
+| | The system detects a person nearby | | | | | |
+| | `Event signal (person-detection signal)` | | | | | |
 | | | | | The system processes the signal | | |
 | | | | | `Call (play)` | | |
 | | | | | | | The system displays instructions |
-| | | | | | | _**The system can display advertisement after idling for a while**_ |
+| | | | | | | _**The system can display an advertisement after being idle for a while**_ |
 | | | | | | | `Call (return)` |
-| The adult male confirms readiness by sound | | | | | | |
+| The adult man confirms readiness with a sound | | | | | | |
 | `Event signal (Sound)` | | | | | | |
 | | | The system detects the sound | | | | |
 | | | `Event signal (Sound detection signal)` | | | | |
 | | | | | The system processes the sound signal | | |
 | | | | | `Call (display)` | | |
 | | | | | | | The system counts down to start the game |
-| | | | | | | _**The system can display advertisement again if no fluid detected in the end of countdown**_ |
+| | | | | | | _**The system can display an advertisement again if no liquid is detected before the countdown ends**_ |
 | | | | | | | `Call (back)` |
-| The adult male starts to use the toilet | | | | | | |
-| `Event signal (Fluid)` | | | | | | |
-| | | | The system detects fluid | | | |
-| | | | `Event signal (Fluid detection signal)` | | | |
-| | | | | The system processes the fluid pressure signal | | |
+| The adult man begins using the urinal | | | | | | |
+| `Event signal (liquid detected)` | | | | | | |
+| | | | The system detects liquid | | | |
+| | | | `Event signal (liquid-detection signal)` | | | |
+| | | | | The system processes the liquid-pressure signal | | |
 | | | | | `Call (game)` | | |
-| | | | | | The system performs the calculation based on the signal  | |
+| | | | | | The system calculates a response based on the signal | |
 | | | | | | `Call (calculation, display)`  | |
-| | | | | | | The system reacts to the adult male through the game based on the calculation |
-| | | | The system detects the direction of the fluid | | | |
-| | | | `Event signal (Fluid direction signal)` | | | |
-| | | | | The system processes the fluid direction signal | | |
+| | | | | | | The system responds to the user through the game |
+| | | | The system detects the direction of the liquid flow | | | |
+| | | | `Event signal (liquid-direction signal)` | | | |
+| | | | | The system processes the liquid-direction signal | | |
 | | | | | `Call (game)` | | |
-| | | | | | The system performs the calculation based on the signal  | |
+| | | | | | The system calculates a response based on the signal | |
 | | | | | | `Call (calculation, display)`  | |
-| | | | | | | The system reacts to the adult male through the game based on the calculation |
-| The adult male finishes using the toilet | | | | | | |
-| `Event signal (Fluid)` | | | | | | |
-| | | | The system detects fluid | | | |
-| | | | `Event signal (Fluid detection signal)` | | | |
-| | | | | The system processes the fluid pressure signal | | |
+| | | | | | | The system responds to the user through the game |
+| The adult man finishes using the urinal | | | | | | |
+| `Event signal (liquid flow stops)` | | | | | | |
+| | | | The system detects that liquid flow has stopped | | | |
+| | | | `Event signal (liquid-flow signal)` | | | |
+| | | | | The system processes the liquid-pressure signal | | |
 | | | | | `Call (game)` | | |
-| | | | | | The system performs the calculation based on the signal  | |
+| | | | | | The system calculates the result based on the signal | |
 | | | | | | `Call (calculation, display)`  | |
 | | | | | | | The system displays the result of the game |
 | | | | | | | `Call (back)` |
-| The adult male keeps occupying the toilet | | | | | | |
-| `Event signal (not leaving)` | | | | | | |
-| | The system detects the same person occupying the toilet | | | | | |
-| | `Event signal (same person)` | | | | | |
+| The adult man continues occupying the urinal | | | | | | |
+| `Event signal (user remains)` | | | | | | |
+| | The system detects that the same person remains at the urinal | | | | | |
+| | `Event signal (same user detected)` | | | | | |
 | | | | | The system processes the signal | | |
 | | | | | `Call (display)` | | |
-| | | | | | | The system displays messages indicating the adult male to leave |
+| | | | | | | The system displays a message prompting the user to leave |
 | | | | | | | `Call (back)` |
 
-To prevent the interaction device fall into deadlock, two extra functions are added in the above table, which are marked yellow:
-* After repeatedly displaying the hint message without getting any response, the interaction device will quit the current process and show the advertisement.
-* If no liquid is detected in a certain time span, the interaction device will quit the current process and show the advertisement.
+To prevent the interactive device from entering a deadlock, two additional functions are added to the table above and highlighted in yellow:
+
+* If the device displays a prompt repeatedly without receiving a response, it exits the current process and displays an advertisement.
+* If no liquid is detected within a specified time, it exits the current process and displays an advertisement.
 
 Below is a graph produced using IBM Rational Rhapsody,
 
 ![ActivityDiagram_Whitebox](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/blob/master/Image/03%20ActivityDiagram_Whitebox.jpg)
 
-More related graphs are in the supplementary 
+Additional related diagrams are included in the appendices.
 
 ### iv. Identify system states	
 
-Another way to analyse the system behaviour is to identify system states. When switching from one state to another, we keep track of how the system changes. This step is helpful for finding unstable states during the process. The result is shown in the table below
+Another way to analyze system behaviour is to identify its states and track transitions between them. This helps reveal unstable states. The results are shown below.
 
 ![](/Image/Identify%20system%20states.jpg)
 
@@ -1194,93 +1203,93 @@ Game subsystem
 
 ### v. Set targets for behaviour	
 
-The template is also useful for collecting other information, such as time related events or actions. It is updated and shown below
+The template can also capture other information, such as time-related events or actions. The updated template is shown below.
 
 ![](/Image/Set%20targets%20for%20behaviour.jpg)
 
 ### vi. Extract functional requirements to originating requirements	
 
-The running description template may help the team focus on the whole system behaviour, instead of subsystem behaviours. Different templates are made for different use cases. After combining all the templates, we can work out the function requirements. Here the requirements are goal-oriented, since each of them corresponds to one or multiple functions. The summarized function requirements are listed in the table below.
+The running-description template helps the team focus on overall system behaviour rather than individual subsystem behaviours. Create a separate template for each use case, then combine them to derive the functional requirements. These requirements are goal-oriented: each corresponds to one or more functions. The resulting requirements are listed below.
 
 | Body detection subsystem | Sound detection subsystem | Liquid detection subsystem | Data processing subsystem | Game subsystem | Display subsystem |
 | --- | --- | --- | --- | --- | --- |
-| The system can detect human being nearby | The system can detect human sound | The system detects fluid pressure | The system can process the human body detection signal | The system can react to the adult male through the game based on the calculation of the fluid pressure | The system can display the reaction on the screen |
-| The system can detect the same person occupying the toilet | | The system can detect the direction of the fluid | The system can process the sound signal | The system can react to the adult male through the game based on the calculation of the fluid direction | The system can display ad again if no instruction is detected for a certain time | 
-| | | | The system can process the liquid pressure signal | | The system can display countdown timer |
-| | | | The system can process the liquid direction signal | | The system can display ad while no liquid is detected by the end of the countdown |
-| | | | | | The system can display the result of the game based on the calculation |
-| | | | | | The system can display messages indicating the adult male to leave |
+| The system can detect a person nearby | The system can detect a user's voice | The system can detect liquid pressure | The system can process the person-detection signal | The system can respond to the user through the game based on liquid-pressure calculations | The system can display its response on the screen |
+| The system can detect when the same person remains at the urinal | | The system can detect the direction of the liquid flow | The system can process the sound signal | The system can respond to the user through the game based on liquid-direction calculations | The system can display advertisements again if no response is received within a specified time | 
+| | | | The system can process the liquid-pressure signal | | The system can display a countdown |
+| | | | The system can process the liquid-direction signal | | The system can display advertisements if no liquid is detected before the countdown ends |
+| | | | | | The system can display the calculated game result |
+| | | | | | The system can display a message prompting the user to leave |
 
 ### vii. Trace derived requirements to original requirements	
 
-Through the previously analysis, we have a better understanding of the functional requirements. During this process, many derived requirements may appear. Here we trace the derived requirements to the original requirements, check if there are conflicts and solve them by modifying the functional requirements. The result is listed in the table below
+The preceding analysis gives us a clearer understanding of the functional requirements and may reveal additional derived requirements. Trace these back to the original requirements, check for conflicts, and resolve them by revising the functional requirements. The results are listed below.
 
 | No. | Derived requirements | function name |
 | --- | --- | --- |
-| DR 1 | The system can detect human being nearby | Body detection |
-| DR 2 | The system can detect human sound | Sound detection | 
-| DR 3 | The system detects fluid pressure | Liquid detection |
-| DR 4 | The system can detect the direction of the fluid | Liquid detection |
-| DR 5 | The system can process the human body detection signal | Signal processing |
+| DR 1 | The system can detect a person nearby | Body detection |
+| DR 2 | The system can detect a user's voice | Sound detection | 
+| DR 3 | The system can detect liquid pressure | Liquid detection |
+| DR 4 | The system can detect the direction of the liquid flow | Liquid detection |
+| DR 5 | The system can process the person-detection signal | Signal processing |
 | DR 6 | The system can process the sound signal | Signal processing |
-| DR 7 | The system can process the liquid pressure signal | Liquid detection |
-| DR 8 | The system can process the liquid direction signal | Liquid detection |
-| DR 9 | The system can react to the adult male through the game based on the calculation of the fluid pressure | Game |
-| DR 10 | The system can react to the adult male through the game based on the calculation of the fluid direction | Game |
+| DR 7 | The system can process the liquid-pressure signal | Liquid detection |
+| DR 8 | The system can process the liquid-direction signal | Liquid detection |
+| DR 9 | The system can respond to the user through the game based on liquid-pressure calculations | Game |
+| DR 10 | The system can respond to the user through the game based on liquid-direction calculations | Game |
 | DR 11 | The system can display instructions | Display |
-| DR 12 | The system can display ad again if no instruction is detected for a certain time | Display |
+| DR 12 | The system can display advertisements again if no response is received within a specified time | Display |
 | DR 13 | The system can display countdown | Display |
-| DR 14 | The system can display ad while no liquid is detected by the end of the countdown | Display |
+| DR 14 | The system can display advertisements if no liquid is detected before the countdown ends | Display |
 | DR 15 | The system can display the result of the game based on the calculation | Display |
-| DR 16 | The system can detect the same person occupying the toilet | Body detection |
-| DR 17 | The system can display messages indicating the adult male to leave | Display |
+| DR 16 | The system can detect when the same person remains at the urinal | Body detection |
+| DR 17 | The system can display a message prompting the user to leave | Display |
 
-Base on the table above, we can trace derived requirements to original requirements.
+Use the table above to trace the derived requirements back to the original requirements.
 
 | No. | Derived requirements | function name | Trace to |
 | --- | --- | --- | --- |
-| DR 1 | The system can detect human being nearby | Body detection | OR 3 |
-| DR 2 | The system can detect human sound | Sound detection | OR 5 |
-| DR 3 | The system can detect fluid pressure | Liquid detection | OR 7 |
-| DR 4 | The system can detect the direction of the fluid | Liquid detection | OR 8 |
-| DR 5 | The system can process the human body detection signal | Signal processing | OR 3 |
+| DR 1 | The system can detect a person nearby | Body detection | OR 3 |
+| DR 2 | The system can detect a user's voice | Sound detection | OR 5 |
+| DR 3 | The system can detect liquid pressure | Liquid detection | OR 7 |
+| DR 4 | The system can detect the direction of the liquid flow | Liquid detection | OR 8 |
+| DR 5 | The system can process the person-detection signal | Signal processing | OR 3 |
 | DR 6 | The system can process the sound signal | Signal processing | OR 5 |
-| DR 7 | The system can process the liquid pressure signal | Liquid detection | OR 8 |
-| DR 8 | The system can process the liquid direction signal | Liquid detection | OR 8 | 
-| DR 9 | The system can react to the adult male through the game based on the calculation of the fluid pressure | Game | OR 9 |
-| DR 10 | The system can react to the adult male through the game based on the calculation of the fluid direction | Game | OR 9 |
+| DR 7 | The system can process the liquid-pressure signal | Liquid detection | OR 8 |
+| DR 8 | The system can process the liquid-direction signal | Liquid detection | OR 8 | 
+| DR 9 | The system can respond to the user through the game based on liquid-pressure calculations | Game | OR 9 |
+| DR 10 | The system can respond to the user through the game based on liquid-direction calculations | Game | OR 9 |
 | DR 11 | The system can display instructions | Display | OR 4 |
-| DR 12 | The system can display ad again if no instruction is detected for a certain time | Display | OR 1 |
+| DR 12 | The system can display advertisements again if no response is received within a specified time | Display | OR 1 |
 | DR 13 | The system can display countdown | Display | OR 6 |
-| DR 14 | The system can display ad while no liquid is detected by the end of the countdown | Display | OR 1 |
+| DR 14 | The system can display advertisements if no liquid is detected before the countdown ends | Display | OR 1 |
 | DR 15 | The system can display the result of the game based on the calculation | Display | OR 9 |
-| DR 16 | The system can detect the same person occupying the toilet | Body detection | OR 10 |
-| DR 17 | The system can display messages indicating the adult male to leave | Display | OR 10 |
+| DR 16 | The system can detect when the same person remains at the urinal | Body detection | OR 10 |
+| DR 17 | The system can display a message prompting the user to leave | Display | OR 10 |
 
-Combining the derived requirements table with the original requirements table, we get the tracing matrix
+Combining the derived and original requirements produces the traceability matrix below.
 
-| | | The device can display ad when idling | The device can receive the ad to be displayed | The device can detect approaching human being | The device can display game instructions | The device can detect the sound of human being | The device can countdown to start the game | The device can detect fluid |  The device can interact with the user based on the pressure and direction of the fluid | The device can calculate and display the result of the game | The device can display the message to suggest that the user shall finish using the toilet as soon as possible |
+| | | Display advertisements while idle | Receive advertisements | Detect an approaching person | Display game instructions | Detect a person's voice | Display a countdown | Detect liquid | Interact based on liquid pressure and direction | Calculate and display the game result | Prompt the user to finish and leave |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | | | OR1 | OR2 | OR 3 | OR 4 | OR 5 | OR 6 | OR 7 | OR 8 | OR 9 | OR 10 |
-| DR 1 | The system can detect human being nearby | | | X | | | | | | | |
-| DR 2 | The system can detect human sound | | | | | X | | | | | |
-| DR 3 | The system can detect fluid pressure | | | | | | | X | | | |
-| DR 4 | The system can detect the direction of the fluid | | | | | | | | X | | |
-| DR 5 | The system can process the human body detection signal | | | | | | | | X | | |
-| DR 6 | The system can process the sound signal | Signal processing | | | | | | | | X | | |
-| DR 7 | The system can process the liquid pressure signal | Liquid detection | | | | | | | | X | | |
-| DR 8 | The system can process the liquid direction signal | Liquid detection | | | | | | | | X | | |
-| DR 9 | The system can react to the adult male through the game based on the calculation of the fluid pressure | | | | | | | | | X | |
-| DR 10 | The system can react to the adult male through the game based on the calculation of the fluid direction | | | | | | | | | X | |
+| DR 1 | The system can detect a person nearby | | | X | | | | | | | |
+| DR 2 | The system can detect a user's voice | | | | | X | | | | | |
+| DR 3 | The system can detect liquid pressure | | | | | | | X | | | |
+| DR 4 | The system can detect the direction of the liquid flow | | | | | | | | X | | |
+| DR 5 | The system can process the person-detection signal | | | | | | | | X | | |
+| DR 6 | The system can process the sound signal | | | | | | | | X | | |
+| DR 7 | The system can process the liquid-pressure signal | | | | | | | | X | | |
+| DR 8 | The system can process the liquid-direction signal | | | | | | | | X | | |
+| DR 9 | The system can respond to the user through the game based on liquid-pressure calculations | | | | | | | | | X | |
+| DR 10 | The system can respond to the user through the game based on liquid-direction calculations | | | | | | | | | X | |
 | DR 11 | The system can display instructions | | | | X | | | | | | |
-| DR 12 | The system can display ad again if no instruction is detected for a certain time | X | | | | | | | | | |
+| DR 12 | The system can display advertisements again if no response is received within a specified time | X | | | | | | | | | |
 | DR 13 | The system can display countdown timer | | | | | | X | | | | |
-| DR 14 | The system can display ad while no liquid is detected by the end of the countdown | X | | | | | | | | | |
+| DR 14 | The system can display advertisements if no liquid is detected before the countdown ends | X | | | | | | | | | |
 | DR 15 | The system can display the result of the game based on the calculation | | | | | | | | | X | |
 | DR 16 | The system can detect the same person occupying the toilet | | | | | | | | | | X |
-| DR 17 | The system can display messages indicating the adult male to leave | | | | | | | | | | X |
+| DR 17 | The system can display a message prompting the user to leave | | | | | | | | | | X |
 
-From the matrix above we can find the original requirements that do no have a corresponding derived requirement. They are converted directly to derived requirements and listed in the table below
+The matrix reveals that original requirement OR2 has no corresponding derived requirement. It is therefore converted directly into a derived requirement and listed below.
 
 | No. | Derived requirements | function name | Trace to |
 | --- | --- | --- | --- |
@@ -1288,13 +1297,13 @@ From the matrix above we can find the original requirements that do no have a co
 
 ### viii. The centrality of the operational description template	
 
-Now we switch back to the operational description template. User is on the left. Based on the user behaviour we can define the norm for the user interface, which can be used for editing the user manual. The requirement norm for each subsystem can be defined based on their behaviour description. What's more, through analysing the template, the test norm and interface requirement norm can also be defined.</br>
+Now return to the operational description template, with the user on the left. The user's behaviour helps define user-interface requirements, which can inform the user manual. Subsystem requirements can be derived from their behaviour descriptions. The template can also help define test criteria and interface requirements.</br>
 
 ![](/Image/Centrality%20of%20the%20operational%20description%20template.jpg)
 
 ## b) Design the flow and control	
 
-To avoid getting lost in the details during function analysis, we use two different methods, one based on functions, the other based on status changes. 
+To keep functional analysis focused, use two complementary methods: one based on functions and the other on state changes.
 
 ### i. Identify functional relationships	
 
@@ -1302,7 +1311,7 @@ System behaviours can be seen as functional interactions between different subsy
 
 | | Body detection | Sound detection | Fluid detection | Data processing | Game | Display | Message receiving | Automatic power saving |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Column is applied or has influence on row | In case any human being approaching the device and cause the system generate signals | In case sound is produced and cause the system generate signals | In case fluid is produced and cause the system generate signals | | | | | |
+| Column affects row when... | A person approaches and generates a signal | A sound is produced and generates a signal | Liquid is detected and generates a signal | | | | | |
 | Body detection | --- | prior to | | cause | | | | |
 | Sound detection | | --- | prior to | cause | | | | |
 | Fluid detection | | | --- | cause | | | | |
@@ -1312,15 +1321,15 @@ System behaviours can be seen as functional interactions between different subsy
 | Message receiving | | | | | | | --- | |
 | Automatic power saving | | | | | | | | --- | 
 
-Note that the entries below the diagonal are empty, otherwise the device will fall into deadlock or infinite loop.
+The entries below the diagonal are empty; otherwise, the device could enter a deadlock or infinite loop.
 
 ### ii. Summarize state changes	
 
-As mentioned above, another way to describe the system behaviours is to implement the status changing matrix, which is focused on status changing and event triggering. Through analysing the function matrix, we have a better understanding on the system behaviours. Through status changing matrix, we can double-check if any system states are omitted in the previous step. As we can see from the table below, there are non-empty entries below the diagonal, which suggests that the system might be in abnormal states. 
+Another way to describe system behaviour is with a state-change matrix, which focuses on state transitions and event triggers. Analyzing the function matrix improves our understanding of system behaviour; the state-change matrix provides a check for states omitted earlier. The table below contains entries below the diagonal, suggesting that the system may enter abnormal states.
 
 ![](/Image/Summarize%20state%20changes.jpg)
 
-In the table above a deadlock state is marked with bold borders. Below is the state change graph. Within the square is the system status. Lines represent paths, with events indicated above them. Each route is a single loop. 
+In the table above, a deadlock state is outlined in bold. The state-change diagram is shown below. Each box represents a system state, and each line represents a transition, with the triggering event shown above it. Each path forms a loop.
 
 ![](/Image/state_change.jpg)
 
@@ -1328,12 +1337,12 @@ In the table above a deadlock state is marked with bold borders. Below is the st
 
 ### i. Identify interfaces and finalize subsystems	
 
-Here we use interface matrix to identify and analyse interfaces. Outer entities and inner components are listed in the top row and left column of the matrix. The rest are interfaces, which describe messages or events transferred between subsystems. The identified interfaces are recorded in the interface control document. 
+Use an interface matrix to identify and analyze interfaces. External entities and internal components are listed in the matrix's top row and left column. The remaining cells describe messages or events exchanged between subsystems. Record the identified interfaces in an interface control document.
 
 | (Event) | Human being who is going to use the toilet | Shopping mall | Body detection system | Sound detection system | Fluid detection system | Data processing system | Game system | Display system |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Human being who is going to use the toilet | --- | | Human being approaching; The same user does not leave | Human being make sound | Human being release liquid in the urinal | Switch to power saving mode when idling for too long | | |
-| Shopping mall | | --- | | | | | | Display ad |
+| Urinal user | --- | | User approaches; the same user remains at the urinal | User makes a sound | User urinates | System enters power-saving mode after an extended idle period | | |
+| Shopping mall | | --- | | | | | | Display advertisements |
 | Body detection system | | | --- | | | Send out signal to be received; Switch to power saving mode when idling for too long | | |
 | Sound detection system | | | | --- | | Send out signal to be received | | |
 | Fluid detection system | | | | | --- | Send out signal to be received | | |
@@ -1341,7 +1350,7 @@ Here we use interface matrix to identify and analyse interfaces. Outer entities 
 | Game system | | | | | | | --- | Transfer signal |
 | Display system | | Receive ad to be displayed | | | | | Receive signal and display | --- |
 
-If we remove the outside entities from the above matrix, we will get the design structure matrix. This is very useful when multiple teams cooperate to accomplish the task. Usually different team works on different subsystem. **It's very important that all the teams have the same definition for every interface**. 
+Removing the external entities from the matrix above yields the design structure matrix. This is useful when multiple teams collaborate on a project, with each team usually responsible for a different subsystem. **All teams must use the same definition for every interface.**
 
 | (Event) | Body detection system | Sound detection system | Fluid detection system | Data processing system | Game system | Display system |
 | --- | --- | --- | --- | --- | --- | --- |
@@ -1352,11 +1361,11 @@ If we remove the outside entities from the above matrix, we will get the design 
 | Game system | | | | | --- | Transfer signal |
 | Display system | | | | | Receive signal and display | --- |
 
-The above matrix should be adjusted to have most of the non-empty entries above the diagonal. What's more, subsystems that have more interactions between each other should be merged to one super subsystem. In our case, from the matrix we can see that the game system, data processing system and display system are closely related. To avoid potential errors, it's better to develop these three systems at the same time. Therefore, we combine them as one, namely display, game and data processing system.
+Adjust the matrix so that most non-empty entries fall above the diagonal. Subsystems that interact frequently should also be combined into a larger subsystem. In this example, the game, data-processing, and display systems are closely related. To reduce the risk of errors, develop them together and combine them into one display, game, and data-processing subsystem.
 
 ### ii. Document links	
 
-In step we study how different subsystems should communicate and interact with each other through their interfaces. Here links may refer to RS232, Ethernet, Wi-Fi, USB etc.
+Next, determine how subsystems should communicate and interact through their interfaces. Connections may use RS-232, Ethernet, Wi-Fi, USB, or other technologies.
 
 | (Event) | Human being who is going to use the toilet | Body detection system | Sound detection system | Fluid detection system | Data, game and display system |
 | --- | --- | --- | --- | --- | --- |
@@ -1368,7 +1377,7 @@ In step we study how different subsystems should communicate and interact with e
 
 ### iii. Identify emergent interactions	
 
-Matrix is very useful as it can reveal relationships between different components, changing of status, interfaces between different subsystems, etc. All the analysis follow the same procedure -- from use cases to function analysis. Now we need to consider some unexpected side-effects which might rise from different subsystems. These emergent interactions may occur due to friction, vibration, heat, etc., which are common among mechanical systems but rare among software systems. We use interaction matrix to analyse these side-effects. Afterwards, we may consider to add new requirements or even subsystems to control the side-effects. 
+Matrices are useful for revealing relationships between components, state changes, and subsystem interfaces. The analyses follow a common process, from use cases to functional analysis. Next, consider unexpected side effects that may arise from interactions between subsystems. These emergent interactions can result from friction, vibration, heat, and similar factors; they are common in mechanical systems but less common in software systems. Use an interaction matrix to analyze these effects, then consider adding requirements or subsystems to control them.
 
 | Side-effect | Human being who is going to use the toilet | Body detection system | Sound detection system | Fluid detection system | Data, game and display system |
 | --- | --- | --- | --- | --- | --- |
@@ -1380,12 +1389,16 @@ Matrix is very useful as it can reveal relationships between different component
 
 ### iv. Sketch a design concept	
 
-Before substantiating the design of subsystems, we will sketch a design concept, which will be very useful later on. 
+Before developing the subsystem designs in detail, sketch an overall design concept. This will be useful in later stages.
+
+The design concept is illustrated below.
+
+![](https://github.com/lvzt/Mens-toilet-interactive-device-project-EN/blob/master/Image/Archetecture.jpg)
 
 
 ### v. Create a rough-cut bill of materials	
 
-From the previous elaborated design we can estimate the types and quantities of raw materials we need, and their cost. We sort them out in descending order of system and subsystem levels. Note that even though we work out the bill of materials, it does not mean that the design is fixed. However, it facilitates the cost estimation of each subsystems. Estimating the total cost at an early stage is rather important, and materials account for a large proportion of the total cost.
+Based on the design developed so far, estimate the types, quantities, and costs of the required materials. Organize them by system and subsystem. Preparing a bill of materials does not mean the design is final; it helps estimate the cost of each subsystem. Early cost estimates are important because materials account for a large share of the total cost.
 
 | 1 | Interactive Urinal Device | | | |
 | --- | --- | --- | --- | --- |
@@ -1428,23 +1441,23 @@ Based on the table above, we estimated the cost. The viability analysis is omitt
 
 ### vi. Allocate target technical performance measure to subsystem	
 
-Through the analysis using the house of quality we have gotten the originating requirements, including the cost and liability. To guarantee that the requirements are satisfied in the end, the targets (including it's technical performance measure) should be allocated to corresponding subsystems. If the estimated cost is higher than expectation, cutting of the cost of each subsystem should be calculated. Here we skip this step. 
+The House of Quality analysis produced the originating requirements, including cost and reliability requirements. To ensure these requirements are met, allocate the targets—including their technical performance measures—to the appropriate subsystems. If the estimated cost exceeds expectations, determine how to reduce the cost of each subsystem. This step is omitted here.
 
 # 6. Validate the design	
 
-Verification is to check if the product is produced in the proper way; Validation is to make sure that the product fits customers' desire. As suggested by the V-model, design and test are related. Here we do not focus on the design-manufacture-test procedure, but rather the steps before and after that.
+Verification checks whether the product was built correctly; validation checks whether it meets customer needs. As the V-model suggests, design and testing are linked. Here, we focus on the activities that precede and follow the design-manufacture-test process.
 
 ## a) Verify requirements	
 
 ### i. Conduct design reviews	
 
-There are two types of verifications: customer verification and internal verification. Through customer verification we can make sure the product is designed as customer requested. In the mean time, ambiguities in the requirements can be clarified during the discussion. These requirements are usually behaviour related, which results in functions that the system should provide. The purpose of the verification is to figure out how to fabricate the product. It should satisfy customer's requirement without violating any regulation. The regulation related requirements are generally running process related, instead of behaviour related. Anyway, during the verification we should focus on the behaviour of the system, instead of the structure of the system.
+There are two types of verification: customer verification and internal verification. Customer verification confirms that the product is designed as requested and provides an opportunity to clarify ambiguous requirements. These requirements are usually behaviour-related and define the functions the system must provide. Verification also determines how to build the product so that it meets customer requirements and complies with regulations. Regulatory requirements usually concern the operating process rather than system behaviour. In either case, verification should focus on system behaviour, not its structure.
 
-For complicated systems, there will be more than one verifications, some for subsystems, some for the whole system. During different verifications we focus on different aspects. The state of design are also different at different stages. One thing for sure, the behaviour description template developed in the previous step will be the main tool for verifications.
+Complex systems may require several verifications: some for individual subsystems and others for the complete system. Each review focuses on different aspects, and the design will be at a different stage of maturity. The behaviour-description template developed in the previous step is a key tool for these verifications.
 
 #### 1. Determine if entry criteria are met	
 
-Evaluation on the design should be done before the verification. The team should determine if entry criteria are met. Listed below are the criteria for evaluation.
+Evaluate the design before verification begins. The team should confirm that the entry criteria have been met. The following items can be used as evaluation criteria:
 
 | User manual |
 | --- |
@@ -1468,31 +1481,31 @@ Evaluation on the design should be done before the verification. The team should
 
 #### 2. Schedule the review meeting	
 
-For internal verifications, experts in the field should be invited. For customer verifications, it's necessary to find customer deputies and form a group. They can present customer opinions properly. 
+Invite subject-matter experts to internal verifications. For customer verifications, assemble a group of customer representatives who can accurately convey customer perspectives.
 
 #### 3. Present the design	
 
-It's recommended to present the product design from high levels to low levels, i.e., integrated product concept → function interaction matrix → status exchange matrix → interface, connection and interaction matrix. To guide the verification group for expressing their opinions effectively, it's better to present them the running description too, therefore they could have a better understanding of the task procedure.
+Present the design from the highest level to the lowest: integrated product concept, functional interaction matrix, state-change matrix, and interface, connection, and interaction matrix. Also provide the running description so reviewers can understand the task sequence and give informed feedback.
 
 #### 4. Collect review panel comments	
 
-Opinions from the verification group on different parts of the design (functional requirements, procedure, etc.) should be collected. These information should be processed and written in the verification reports. 
+Collect the review group's comments on all parts of the design, including functional requirements and procedures. Analyze the feedback and document it in the verification report.
 
 #### 5. Use exit criteria to assess whether the review was passed	
 
-Before the verification meeting, the exit criteria should be distributed to the group members. It should include: satisfaction of the customer requirements; technical viability of the design; risk of the project etc. Based on the exit criteria group members can assess whether the review is passed. 
+Distribute the exit criteria to the review group before the meeting. These criteria should cover customer requirements, technical feasibility, project risks, and other relevant factors. Reviewers can use them to determine whether the design passes the review.
 
 #### 6. Reschedule if the review did not pass	
 
-If the review does not pass the verification, it can be modified based on the advices in the report, and reschedule for the next verification. 
+If the design does not pass verification, revise it based on the report's recommendations and schedule another review.
 
 ### ii. Develop the test plan	
 
-Usually the test plan will be worked out at a rather late stage. In that case, the content of the test plan will be based on the product design instead of requirements. We suggest the team to work out the test plan at an early stage, therefore the original requirements won't be omitted during the test.
+Test plans are often developed late in the process and may then be based on the product design rather than on the requirements. Develop the test plan early to help ensure that testing covers all original requirements.
 
 #### 1. Identify behavioural test sequence	
 
-The running description template is used for designing test procedure. Two columns are added in the template: the expected result and the real result. The real result should be filled in by the test engineer.  What's more, the template should also involve any special setups required for the test, such as equipments, costumes.
+Use the running-description template to design the test procedure. Add two columns: expected result and actual result. The test engineer records the actual result. Also include any special test setup, such as equipment or protective clothing.
 
 For our project, the test procedure is as follows,
 
@@ -1515,49 +1528,49 @@ For our project, the test procedure is as follows,
 
 #### 2. Develop behavioural test methodology	
 
-Through behaviour analysis we have gotten the original requirements. There should be a test plan for every system behaviour. Usually test plans are presented in tables, listed with test schedules, test equipments, entrance and exit conditions. Entrance condition is the requirements to be satisfied before the test; exit condition is the minimum requirements for passing the test. 
+Behaviour analysis produces the original requirements. Each system behaviour should have a corresponding test plan. Test plans are usually presented in tables listing the schedule, equipment, and entry and exit conditions. Entry conditions are the requirements that must be met before testing; exit conditions are the minimum criteria for passing.
 
-For some tests it's not necessary to wait until the prototype system is fully developed. The earlier a test is started, the earlier defects in the design can be detected and fixed. The test stage can easily become the bottleneck of the project. To avoid accumulating too many test tasks and causing a delay, it's better to start the tests as early as possible.
+Some tests can begin before the prototype is complete. Starting early helps detect and correct design defects sooner. Testing can easily become a project bottleneck, so begin as early as possible to avoid a backlog and delays.
 
-The exit condition shouldn't be very flexible. It should be approved by customers, owners and rule makers. Tests should be repeated and analysed using statistics methods. While developing the test plan, it's better to have a full requirements list with complete structures, clear descriptions. For the ideal case, test plans should be developed based on the requirements list. Therefore, test plans should be considered during the preparation of the requirements. 
+Exit criteria should be clear and stable, and approved by customers, owners, and regulators. Repeat tests and analyze the results statistically. Developing test plans requires a complete, well-structured list of clearly written requirements. Ideally, derive test plans directly from that list; therefore, consider testing while preparing the requirements.
 
 For our project, behaviour test plan is analysed as follows,
 
 | Test No. | Test method | Test equipment | Entry condition | Exit condition |
 | --- | --- | --- | --- | --- |
-| TP1 | Test procedure: adult male use the toilet | Adult male | Fully developed prototype | Instruction is displayed when adult male approaching the device: after detect human sound, the system starts countdown; Interactive game responses to the fluid released by the adult male; Game results is displayed when adult male finishes using the urinal; Ad is displayed when system is idle |
-| TP2 | Test procedure: adult male approaching the device and leave | Adult male | Body detection, display, data processing and game systems | Instruction is displayed when adult male approaching; Ad is displayed when adult male leaves |
-| TP3 | Test procedure: adult male approaching the device, send out sound instruction and then leave | Adult male |  Body detection, display, data processing and game systems | Instruction is displayed when adult male approaching the device: after detect human sound, the system starts countdown; Ad is displayed when system is idle |
-| TP4 | Test procedure: adult male keep occupying the urinal after finish using it | Adult male |  Body detection, display, data processing and game systems | Instruction is displayed when adult male approaching the device: after detect human sound, the system starts countdown; Interactive game responses to the fluid released by the adult male; Game results is displayed when adult male finishes using the urinal; Leaving instruction is displayed when detecting the same adult male still occupying the urinal |
+| TP1 | Test procedure: An adult man uses the urinal | Adult man | Fully developed prototype | Instructions appear when the user approaches; after the system detects a sound, the countdown starts; the game responds to the user's input; the result appears when the user finishes; an advertisement appears when the system is idle |
+| TP2 | Test procedure: An adult man approaches the device and leaves | Adult man | Body-detection, display, data-processing, and game subsystems | Instructions appear when the user approaches; an advertisement appears after the user leaves |
+| TP3 | Test procedure: An adult man approaches, gives a voice command, and leaves | Adult man | Body-detection, display, data-processing, and game subsystems | Instructions appear when the user approaches; after the system detects a sound, the countdown starts; an advertisement appears when the system returns to idle |
+| TP4 | Test procedure: An adult man remains at the urinal after finishing | Adult man | Body-detection, display, data-processing, and game subsystems | Instructions appear when the user approaches; after the system detects a sound, the countdown starts; the game responds to the user's input; the result appears when the user finishes; a prompt appears if the same user continues to occupy the urinal |
 
 #### 3. Repeat for non-behavioural tests	
 
-Most of the non-behavioural requests can be obtained using the quality house. Some additional requests may be generated during the review. Test are required for every request. 
+Most non-behavioural requirements can be derived from the House of Quality. Reviews may produce additional requirements, and each requirement needs a test.
 
 For our project, non-behavioural tests are listed in the table below,
 
 | Primary request | Abstract name | Test id | Test method | Validation method | Test equipment | Entry condition | Exit condition |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| OR 13 | The area of the detector covered by waterproof material | TP 5 | Test process: test the area of the urinal need to be modified | Analysis | Calliper, calculator | Finish modification of the urinal | The area of the modification is less than 80 mm<sup>2</sup> |
-| OR 14 | The maximum detection area | TP 6 | Test process: test the detection area in the urinal | Analysis | Fluid pressure and direction detectors | Install fluid pressure and direction detectors in the urinal | The maximum detection area is no less then 120 mm<sup>2</sup> |
-| OR 15 | The maximum number of detectors can be installed | TP 7 | Test process: test the amount of detectors can be installed in the urinal | Check | Fluid pressure and direction detectors | Install fluid pressure and direction detectors in the urinal | The amount of detectors can be installed in the urinal is no less than 5 | 
-| OR 16 | The minimum volume of the human sound can be detected | TP 8 | Test process: test if the sound detector can detect human sound | Physical test | Sound detector | Install sound detector in the urinal | The detector can detect sound higher than 40 dB |
-| OR 17 | The maximum time waiting to start the game | TP 9 | Test process: test the time to start the game after countdown | Analysis and physical test | Display, data processing and game system | Body and sound detector working properly | The maximum waiting time for starting the game is 3 second |
-| OR 18 | The maximum time waiting to display the game result | TP 10 | Test process: Adult male finish using the toilet and see the game result | Physical test | Fluid pressure and direction detectors, display, data processing, game system | Adult male releases urine in the urinal | The maximum time waiting for the game result is 0.1 second |
-| OR 19 | User selects the same game for no less than 3 times | TP 11 | Test process: there are multiple games for selection | Analysis and check | Display, data processing, game system | Adult male releases urine in the urinal | User selects the same game for at least 3 times |
-| OR 21 | The waiting time for displaying the quit using the urinal message | TP 12 | Test process: The same user keep occupying the urinal, the device display message indicting he should leave | Analysis and test | Display, data processing, game system | The adult male finish using the toilet and leave | The waiting time for displaying the message is 8 second |
-| OR 22 | Components are compactly allocated | TP 13 | Test process: All subsystems are installed compactly | Analysis and test | Display, data processing, game system | All subsystems are installed | All the components can be contained in three boxes | 
-| OR 23 | Auto switch | TP 14 | Test process: correctly set the timer of the device | Analysis and test | Display, data processing, game system | Display, data processing and game systems are installed | Set the auto switch off time at 1 am and auto switch on time at 7 am |
+| OR 13 | Area covered by waterproof material | TP 5 | Measure the area of the urinal that must be modified | Analysis | Caliper, calculator | Urinal modifications are complete | The modified area is less than 80 mm<sup>2</sup> |
+| OR 14 | Maximum detection area | TP 6 | Measure the detection area in the urinal | Analysis | Liquid-pressure and direction detectors | Detectors are installed in the urinal | The detection area is at least 120 mm<sup>2</sup> |
+| OR 15 | Maximum number of installable detectors | TP 7 | Count the detectors that can be installed in the urinal | Inspection | Liquid-pressure and direction detectors | Detectors are installed in the urinal | At least five detectors can be installed |
+| OR 16 | Minimum sound level detectable | TP 8 | Test whether the sound detector detects a human voice | Physical test | Sound detector | Sound detector is installed in the urinal | The detector responds to sound levels of 40 dB or higher |
+| OR 17 | Maximum time to start the game | TP 9 | Measure the time from the end of the countdown to the start of the game | Analysis and physical test | Display, data-processing, and game subsystems | Body and sound detectors are working properly | The game starts within 3 seconds |
+| OR 18 | Maximum time to display the game result | TP 10 | Have an adult man finish using the urinal and observe the result | Physical test | Liquid-pressure and direction detectors, display, data-processing, and game subsystems | An adult man uses the urinal | The game result appears within 0.1 seconds |
+| OR 19 | User can select the same game at least three times | TP 11 | Test game selection when multiple games are available | Analysis and inspection | Display, data-processing, and game subsystems | Multiple games are available | The user can select the same game at least three times |
+| OR 21 | Delay before displaying the message prompting the user to leave | TP 12 | Have the same user remain at the urinal; verify that the device displays a message prompting him to leave | Analysis and test | Display, data-processing, and game subsystems | The user has finished using the urinal | The message appears after 8 seconds |
+| OR 22 | Compact arrangement of components | TP 13 | Verify that all subsystems are installed compactly | Analysis and test | Display, data-processing, and game subsystems | All subsystems are installed | All components fit within three enclosures |
+| OR 23 | Automatic power switching | TP 14 | Set and verify the device's timer | Analysis and test | Display, data-processing, and game subsystems | Display, data-processing, and game subsystems are installed | The device switches off at 1 a.m. and on at 7 a.m. |
 
-After finishing the plan for non-behavioural tests, a table should be designed for practical test. For example, after 10 tests, statistical evaluations (mean, variance, etc.) based on six sigma can be used for determining if the design has passed the test or not.
+After planning the non-behavioural tests, create a table for recording practical test results. For example, after ten trials, statistical measures such as the mean and variance can be used to determine whether the design passes.
 
 #### 4. Map test activities to system requirements
 
-It's important to check the completeness of the tests. We map the test activities to system requirements. In this way we can be sure that there is a test activity for every original request. The result will be presented in a reference matrix. Any omitted tests should be added now.
+Check that the test plan is complete by mapping test activities to system requirements. This ensures that every original requirement has a corresponding test. Record the mapping in a traceability matrix and add any missing tests.
 
 | Originated from | Derived request number | Derived function request | Function name | Test process |
 | --- | --- | --- | --- | --- |
-| OR 3 | DR 1 | Device can detect human being approaching | Body detection | TP 1 | 
+| OR 3 | DR 1 | The device can detect an approaching person | Body detection | TP 1 | 
 | OR 5 | DR 2 | Device can detect the sound sent out by the adult male | Sound detection | TP 1 |
 | OR 7 | DR 3 | Device can detect the fluid pressure | Fluid detection | TP 1 | 
 | OR 8 | DR 4 | Device can detect the fluid direction at many detection points | Fluid detection | TP 1 |
@@ -1568,7 +1581,7 @@ It's important to check the completeness of the tests. We map the test activitie
 | OR 9 | DR 9 | Device can perform calculation based on the fluid pressure signal | Game | TP 1 |
 | OR 9 | DR 10 | Device can perform calculation based on the fluid direction signal | Game | TP 1 |
 | OR 4 | DR 11 | Device can display game instructions | Display | TP 1 | 
-| OR 1 | DR 12 | Device can return to the initial state after displaying the game instructions for a while without receiving human sound indicating starting the game | Display | TP 2 |
+| OR 1 | DR 12 | The device can return to its initial state if it receives no voice command after displaying the game instructions | Display | TP 2 |
 | OR 6 | DR 13 | Device can display countdown | Display | TP 1 |
 | OR 1 | DR 14 | Device can return to the initial states by the end of the countdown if no fluid detected | Display | TP 3 | 
 | OR 9 | DR 15 | Device can display the game result based on the calculations | Display | TP 1 |
@@ -1580,15 +1593,15 @@ The result of checking the test plan for non-behavioural requests is presented i
 | Request ID | Non-behavioural request | Abstract name | Test process |
 | --- | --- | --- | --- |
 | OR 13 | The area of waterproof material is less than 80 mm<sup>2</sup> | The area of waterproof material | TP 5 |
-| OR 14 | The detection area of the toilet is larger than 120 mm<sup>2</sup> | The area of detection | TP 6 |
-| OR 15 | The number of detectors are no less than 5 | The number of detectors | TP 7 |
-| OR 16 | The volume to activate sound detector is at least 40 db | The volume to activate sound detector | TP 8 |
+| OR 14 | The urinal's detection area is at least 120 mm<sup>2</sup> | Detection area | TP 6 |
+| OR 15 | At least five detectors can be installed | Number of detectors | TP 7 |
+| OR 16 | The sound detector activates at a sound level of at least 40 dB | Sound activation level | TP 8 |
 | OR 17 | The game can be started within 3 seconds | The time to start the game | TP 9 |
-| OR 18 | The game can display the result within 0.1 second | The time for displaying the result | TP 10 |
-| OR 19 | The user choose the same game for at least 3 times | The times the user choose the same game | TP 11 |
-| OR 21 | After waiting for at least 8 seconds, the device will display message indicating the user to leave | The waiting time for displaying the message | TP 12 | 
-| OR 22 | All the components can be placed in no more than 3 boxes | The collection of components | TP 13 |
-| OR 23 | The device will automatically switch on at 7 am and switch off at 1 am | Automatic switch on and off | TP 14 |
+| OR 18 | The game result appears within 0.1 seconds | Result-display time | TP 10 |
+| OR 19 | The user can select the same game at least three times | Number of selections | TP 11 |
+| OR 21 | The device displays a message prompting the user to leave after 8 seconds | Message-display delay | TP 12 | 
+| OR 22 | All components fit within no more than three enclosures | Component arrangement | TP 13 |
+| OR 23 | The device switches on automatically at 7 a.m. and off at 1 a.m. | Automatic power switching | TP 14 |
 
 A reference matrix can be developed to check the completeness of the tests.
 
@@ -1598,17 +1611,17 @@ Here we find that OR2 (the interactive device should be able to receive instruct
 
 | | | | |
 | --- | --- | --- | --- |
-| OR 2 | The device can receive instructions and display ads | Display ads | TP 15 |
+| OR 2 | The device can receive and display advertisements | Advertisement display | TP 15 |
 
 ## b) Manage risks
 
-Risk management is of great importance. It has been taken into considerition when working out the quality house. There are two ways to manage risks: the bottom-up method -- the failure mode and effects analysis (FMEA); the bottom down method -- fault tree analysis (FTA). For our project, we choose FMEA. Behaviours that minimize risks are called rectification behaviours, which aim to reduce probability of malfunctions, and the potential damage they may introduce.
+Risk management is essential and has already been considered in the House of Quality. Two approaches are failure modes and effects analysis (FMEA), a bottom-up method, and fault tree analysis (FTA), a top-down method. This project uses FMEA. Behaviours designed to reduce the likelihood or impact of malfunctions are called corrective behaviours.
 
 ### i. Conduct failure modes and effects analysis (FMEA)
 
 #### 1. Select functions
 
-As mentioned above, the FMEA is a bottom-up method, which starts the analysis from the basic components or subsystems. For our project we start with subsystem. Note that analysis start with functions may help us to discover the same risks.
+As noted above, FMEA is a bottom-up method that begins with basic components or subsystems. For this project, we begin at the subsystem level. Analyzing functions instead may reveal the same risks.
 
 | |
 | --- |
@@ -1621,7 +1634,7 @@ As mentioned above, the FMEA is a bottom-up method, which starts the analysis fr
 
 #### 2. Identify failure modes	
 
-Here we identified failure modes for every subsystem. Note that some subsystems may have more than one failure modes.
+The table below identifies failure modes for each subsystem. A subsystem may have more than one failure mode.
 
 | Failure mode index | Identified function or subsystem | Failure mode |
 | --- | --- | --- |
@@ -1642,27 +1655,27 @@ Here we identified failure modes for every subsystem. Note that some subsystems 
 
 #### 3. Assess potential impact of failure	
 
-Failure modes are classified in three levels, according to their impact. 1. local -- direct impact caused by the malfunction; 2. system -- impact on the whole system; 3. task -- impact on the environment and surrounding people. 
+Classify failure impacts at three levels: **local**, the direct impact of the malfunction; **system**, the impact on the complete system; and **task**, the impact on the environment and people nearby.
 
 ![](/Image/Assess%20potential%20impact%20of%20failure.jpg)
 
 #### 4. Brainstorm possible causes	
 
-Next is to analyse every failure mode and find out the reason. There are many different causes. Most of them fall into four categories: human, machine(such as components failure), method(such as software error), and material. 
+Next, analyze each failure mode to identify its causes. Causes generally fall into four categories: people, machines (such as component failure), methods (such as software errors), and materials.
 
 ![](/Image/Brainstorm%20possible%20causes.jpg)
 
 #### 5. Suggest corrective actions	
 
-After finding out the causes of failures, it's time to look for corrective actions to reduce the chance of malfunctions occur. It's important to consider the timing for corrective actions. The three windows are: during design, manufacture and running. 
+After identifying the causes of failures, determine corrective actions to reduce the likelihood of malfunctions. Consider when each action should be taken: during design, manufacturing, or operation.
 
 ![](/Image/Suggest%20corrective%20actions.jpg)
 
-Although we have gotten the result of the analysis, it doesn't mean the concerning systems have to be modified. We need to estimate the cost and evaluate the benefit for the action.
+The analysis results do not automatically mean that the affected systems must be changed. Estimate the cost and evaluate the benefits of each action before proceeding.
 
 #### 6. Rate the severity of impact
 
-Next we need to estimate the probabilities of the failures occur and the damage they may cause. The table below shows the rate of the severity of impact.
+Next, estimate the likelihood of each failure and the damage it could cause. The table below defines the severity ratings.
 
 | Severity | Description | Explanation |
 | --- | --- | --- |
@@ -1673,12 +1686,12 @@ Next we need to estimate the probabilities of the failures occur and the damage 
 | 5 | Low | Problems can be fixed within one hour |
 | 6 | Medium | Problems can be fixed within 4 hours |
 | 7 | High | Problems are not fixable. Part of the device malfunctions |
-| 8 | Dangerous (with alarm) | The device can cause injury of the user or prople nearby. Alarm will be triggered in advance |
-| 9 | Dangerous (without alarm) | The device can cause injury of the user or prople nearby. Alarm will not be triggered |
+| 8 | Dangerous (with alarm) | The device could injure the user or nearby people, but an alarm will sound in advance |
+| 9 | Dangerous (without alarm) | The device could injure the user or nearby people without an advance alarm |
 
 #### 7. Rate the likelihood of causal occurrence	
 
-To rate the likelihood of causal occurrence, we use the table below. Here MTTF is mean time between failures. 
+Use the table below to rate the likelihood of occurrence. Here, MTTF means mean time to failure.
 
 | Possibility | Description |
 | --- | --- |
@@ -1695,13 +1708,13 @@ To rate the likelihood of causal occurrence, we use the table below. Here MTTF i
 
 #### 8. Assess the risks	
 
-For a simple project, risks can be analysed using using a two dimensional table, one dimensional corresponds to likelihood; the other corresponds to severity. To assess the risks, simply multiply the values along the two axis gives the risk priority number(RPN), i.e., likelihood * severity = RPN.
+For a simple project, risks can be analyzed using a two-dimensional matrix: one dimension represents likelihood and the other severity. Multiply the two ratings to calculate the risk priority number (RPN): likelihood × severity = RPN.
 
 ![](/Image/Assess%20the%20risks.jpg)
 
 #### 9. Prioritize the action	
 
-The last step is to prioritize the action. It's better to find solutions for risks with high priorities as quickly as possible. It worth to note that some risks may cause severe damage, but it is very unlikely to occur. Therefore, it has a very low RPN. Such ricks should be re-evaluated as derived requirements. 
+The final step is to prioritize corrective actions and address high-priority risks as soon as possible. Some risks could cause severe harm but are very unlikely, giving them a low RPN. Reassess such risks and consider expressing them as derived requirements.
 
 For our project, the priorities are listed in the table below
 
@@ -1709,58 +1722,58 @@ For our project, the priorities are listed in the table below
 
 # 7. Execute the design	
 
-From now on, we will shift the focus towards project managements. In reality, no matter how perfect the design is, the team will encounter many unexpected obstacles in practice. It's important to have a well organised team that can respond to changes of environment promptly. It's important to develop a systematic view on the changes, based on the interaction between different subjects.
+We now shift our focus to project management. Regardless of how well the design is prepared, teams encounter unexpected obstacles during implementation. A well-organized team can respond to changing circumstances promptly. It is also important to understand changes systematically, including how different areas of the project affect one another.
 
 ## a) Schedule the project and track progress	
 ### i. Develop the task list (work breakdown structure)	
 
-The main task of the project manager is to define the project category, and then identify all the tasks to be done within the category. If the estimated cost exceeds the budget, it's necessary to find a way to reduce the cost, or negotiate with the investor to increase the budget. 
+The project manager's main task is to define the project's scope and identify all the work required within it. If the estimated cost exceeds the budget, reduce costs or negotiate with the sponsor for additional funding.
 
-Here the first step is to develop a task list for all tasks within the category. Tasks can be decomposed and sorted base on their ranks. 
+The first step is to create a task list for all the work within the project scope. Tasks can be broken down and organized by level.
 </br>
 ![](/Image/Develop_the_task_list.jpg)
 </br>
-We list all the low rank activities in a new table and give each of them a number.</br>
+List the lowest-level activities in a separate table and assign each one a number.</br>
 ![](/Image/Develop_the_task_list_2.jpg)
 </br>
 
 ### ii. Estimate durations	
 
-To work out the schedule, it's necessary to estimate the time for each task. This estimation is based on experience, which can be modified during the action. For our project the estimation is listed in the table below.
+To create the schedule, estimate the duration of each task. These estimates are based on experience and can be revised as the work progresses. The estimates for this project are shown below.
 </br>
 ![](/Image/Estimate%20durations.jpg)
 </br>
 ### iii. Task percent complete	
 
-The project manager should follow each task and make sure none of them is overdue. If the project requires collaboration of different teams, leaders of the teams should report to the project manager about their progress. These informations are added in the same table.
+The project manager should track each task and ensure that none falls behind schedule. If several teams are involved, their leaders should report progress to the project manager. Record this information in the same table.
 </br>
 ![](/Image/Task%20percent%20complete.jpg)
 </br>
 ### iv. Identify task inputs, outputs, and deliverables	
 
-It's important to be aware of the relation between different tasks. This relation can be presented in a task input-output matrix, which describe the order of design, manufacture and test of all tasks. 
+It is important to understand the dependencies between tasks. A task input-output matrix can show the relationships and sequence of design, manufacturing, and testing activities.
 
-For our project, the matrix is composed of 26 design and manufacture activities, and 14 test activities. For simplicity here we show part of the matrix as an example. The complete matrix can be found in the excel file "task input-output matrix". For example, the A.01 subsystem requirement will define the interfaces, norms and requirements of the body and sound detection subsystems, which should be worked out before purchase. 
+For this project, the matrix contains 26 design and manufacturing activities and 14 testing activities. Only part of it is shown here; the complete matrix is in the Excel file “task input-output matrix.” For example, subsystem requirement A.01 defines the interfaces, standards, and requirements for the body- and sound-detection subsystems. These should be established before purchasing components.
 </br>
 ![](/Image/Identify%20task%20inputs,%20outputs,%20and%20deliverables.jpg)
 </br>
-The summary of the task input-output matrix
+Summary of the task input-output matrix:
 </br>
 ![](/Image/Identify%20task%20inputs,%20outputs,%20and%20deliverables%202.jpg)
 </br>
 ### v. Establish task precedence relationships	
 
-After working out the task input-output matrix, it's easy to generate the establish the task precedence matrix. Each cell marked as "1" in the matrix indicates that the task labelled in the row should be finished prior to that labelled in the column. For our project, only part of the matrix is presented here. The complete matrix can be found in the excel file -- "task precedence matrix".
+Once the task input-output matrix is complete, create the task-precedence matrix. A cell marked “1” indicates that the task in its row must be completed before the task in its column. Only part of the matrix is shown here; the complete matrix is in the Excel file “task precedence matrix.”
 </br>
 ![](/Image/Establish%20task%20precedence%20relationships.jpg)
 </br>
-In the above matrix, some of the cells under the diagonal are labelled as "1", indicating that the order of the tasks should be adjusted. This work can be done by using computer programs. The adjusted tasks are listed in the table below based on their priorities. 
+In the matrix above, some cells below the diagonal are marked “1,” indicating that the task order should be adjusted. This can be done using a computer program. The adjusted task order is shown in the table below.
 </br>
 ![](/Image/Establish%20task%20precedence%20relationships%202.jpg)
 </br>
 ### vi. Schedule the project	
 
-The next step is to work out the schedule, which presents the start and end time of each task. 
+Next, create a schedule showing the start and end times for each task.
 </br>
 ![](/Image/Schedule%20the%20project.jpg)
 </br>
@@ -1768,7 +1781,7 @@ Note that the start time is assigned as the earliest time the task may be starte
 
 ### vii. Display a Gantt chart	
 
-The schedule can be visualized using Gantt chart. Here we use MS Project to produce the Gantt chart. 
+Visualize the schedule with a Gantt chart. The chart below was created using Microsoft Project.
 </br>
 ![](/Image/Gantt%20chart%20schedule%20V1.gif)
 </br>
@@ -1776,58 +1789,58 @@ Note that many tasks are parallel. Here we do not consider the competition of re
 
 ### viii. Adjust the schedule for team availability	
 
-For a small project, adjustment of the schedule can be done by using the test for error method and add delay in the schedule. For big projects, this step can be done by using computer programs. For our project, the result of the adjustment is displayed in the table below.
+For a small project, adjust the schedule through trial and error by adding delays where needed. For larger projects, use project-management software. The adjusted schedule for this project is shown below.
 
-In the previous MS project table, a column of "Levelling Delay" is added. Next, we need to assign tasks to each team member, based on his/her availability. 
+Add a “Leveling Delay” column to the previous Microsoft Project table. Then assign tasks to team members according to their availability.
 </br>
 ![](/Image/Gantt%20chart%20schedule%20_%20delay%20V1.gif)
 </br>
-Team members are added in the Gantt chart. We should go through each member and check if there is any time conflict between different tasks. If yes, a delay should be added in schedule. 
+Add team members to the Gantt chart and check each person's assignments for scheduling conflicts. If a conflict occurs, add a delay to the schedule.
 </br>
 ![](/Image/Adjust%20the%20schedule%20for%20team%20availability.jpg)
 ![](/Image/Adjust%20the%20schedule%20for%20team%20availability%202.jpg)
 </br>
-Fill each team member into the Gantt chart, and adjust the order, focusing on tasks assigned to the same employee. At the same time, check whether there are two or more tasks requiring to start at same time, then introduce delay time.
+Assign each team member to tasks in the Gantt chart and adjust the order of tasks assigned to the same person. Check for tasks that require the same person at the same time, and add delays where necessary.
 </br>
 ![](/Image/Gantt%20chart%20schedule%20_%20delay_team%20member%20V1.gif)
 </br>
-## b) Conduct management reviews	
+## b) Conduct management reviews
 
-By conducting management reviews, we can check if the project progresses according to the schedule. In this step, all the team leaders should report to the project manager. For efficiency, normally the report is presented in one A4 paper, which contains the following contents:
+Management reviews help determine whether the project is progressing according to schedule. Team leaders report to the project manager. For efficiency, each report is usually limited to one A4 page and includes:
 
-- achievements; works have been done since last review
-- plan; works should be done before next review
-- metric; a practical and objective way to evaluate the result
-- obstacles; problems the teams encountered, which may cause delay or cost exceeds budget
+* **Achievements:** Work completed since the previous review.
+* **Plan:** Work to be completed before the next review.
+* **Metrics:** Practical, objective measures for evaluating results.
+* **Obstacles:** Problems that may delay the project or cause it to exceed its budget.
 
-For our project, the result is presented in the table below
+The review report for this project is shown below.
 </br>
 ![](/Image/Conduct%20management%20reviews.jpg)
 </br>
-During the review, based on the information from all the team leaders, the project manager should judge the situation and draw following conclusions if necessary,
+During the review, the project manager should consider the team leaders' reports and take the following actions when necessary:
 
-- stop the project. If the target is not reachable, stop the project may save cost
-- allocate more resources. This may help the project progress faster
-- modify the target or the requirements. If the cost is too high, it's better to negotiate with the customer and see if it's possible to reduce the quality or cut some functions, and therefore reduce the total cost
+* **Stop the project.** If the objectives are unattainable, stopping may reduce costs.
+* **Allocate more resources.** Additional resources may help the project progress faster.
+* **Revise the objectives or requirements.** If costs are too high, discuss with the customer whether requirements can be adjusted or functions removed to reduce the total cost.
 
 # 8. Iterate the design process	
 
 ## a) Iterate until feasible	
 
-All the above mentioned steps are in the same mode, from one start point, going through all the analysis steps, and reach the end. However, when errors occur during the development process, or it turns out that the design cannot satisfy all the requirements, or some components fail the tests, it's necessary to backtrack and iterate the design process.
+The steps described above follow a linear process from the starting point through analysis to completion. However, if errors arise during development, the design cannot meet all requirements, or components fail testing, it is necessary to revisit earlier steps and iterate.
 
 ### i. Backtracking strategies	
 
-- terminate or modify the project
-- modify the requirements, narrow down the project, or increase the investment
-- lower the exit standards. If some modules cannot pass the test, it might be OK to consider to lower the standard for acceptance 
-- improve the quality of the related components or subsystems. Sometimes it is due to the quality, not the design.
-- adjust the parameters. Maybe the design is viable, but the parameters are far from optimized. 
-- backtrack to the selection phase, try the second solution, evaluate the viability. 
-- backtrack to the concept category tree and look for other possible solutions. 
-- merge functions. Sometimes extending functions of one component may make other components with similar functions redundant. 
-- describe functions or problems more abstractly. Maybe there are too much restrictions on descriptions. Redefining them during the abstraction may be helpful for finding new solutions. 
-- add new functions, tasks or parameters. Maybe the current design does not have enough freedom to satisfy all the requirements. Adding new sub-functions may provide more design freedom.
+* Terminate or modify the project.
+* Modify the requirements, narrow the project's scope, or increase the investment.
+* Lower the exit criteria. If some modules fail testing, it may be acceptable to lower the acceptance threshold.
+* Improve the quality of the relevant components or subsystems. The problem may be quality-related rather than a design flaw.
+* Adjust the parameters. The design may be feasible, but its parameters may not yet be optimized.
+* Return to the selection phase, try the second-best solution, and evaluate its feasibility.
+* Return to the concept tree and explore other possible solutions.
+* Merge functions. Extending one component's functions may make other components with similar functions redundant.
+- Describe functions or problems more abstractly. Descriptions may be too restrictive; revising them at a higher level of abstraction may reveal new solutions.
+- Add functions, tasks, or parameters. If the current design lacks the flexibility to meet all requirements, adding subfunctions may create more design freedom.
  
 For our project, the backtracking strategy is shown in the table below
 </br>
@@ -1835,61 +1848,61 @@ For our project, the backtracking strategy is shown in the table below
 </br>
 ## b) Iterate with improvement	
 
-This document follows the procedure described in the book -- Getting Design Right, which combines the constantly improving concept in quality management with system engineering. Among the eight steps we mentioned above, the first six steps (define, measure, explore, optimize, develop, validate) are corresponding to three steps (plan, perform and check) in quality management. Data collected during validation in one iteration can be used during measurement in the next iteration. In this case, the last two steps (execute and iterate) are corresponding to the action step in quality management. 
+This document follows the process described in *Getting Design Right*, which combines continuous improvement in quality management with systems engineering. Of the eight steps listed above, the first six—define, measure, explore, optimize, develop, and validate—correspond to the plan, perform, and check stages of quality management. Data collected during validation in one iteration can inform measurement in the next. The final two steps, execute and iterate, correspond to the act stage.
 
-Not all iterations result successful. It's important to learn and improve during each iteration. 
+Not every iteration succeeds. It is important to learn and improve with each one.
 
-- tailor the procedure. Before starting to iterate, it's important to have a clear idea on the fundamental of the design, the actions to be taken, how far you should go along the path etc.
-- develop standards for effectiveness measurements and competitions. 
-- track the performance, be clear about the time consuming activities, have a better estimation on timing. 
-- collect feedback, communication with each team, discuss the result of the iteration, weigh the pros and cons, improve the performance. 
+* Tailor the process. Before iterating, clarify the design fundamentals, the actions to take, and how far to proceed.
+* Define standards for measuring effectiveness and comparing alternatives.
+* Track performance, identify time-consuming activities, and improve duration estimates.
+* Gather feedback, communicate with each team, discuss the results of each iteration, weigh the pros and cons, and improve performance.
 
 ## c) Iterate by level	
 
-Iteration by level is in the nested form, which is different from the previous analysis. 
+Level-based iteration is nested and differs from the preceding analysis.
 
 ### i. Level-by-level decomposition: the Vee diagram	
 
-According to system engineering, we describe a system through its context, behaviour and subsystems. The whole system is decomposed into many subsystems, which can be divided again and again, forms V shape design procedure -- the system engineering procedure. The above mentioned eight steps are applied to different levels. 
+Systems engineering describes a system in terms of its context, behaviour, and subsystems. The overall system is decomposed into subsystems, which can be decomposed further, forming the V-shaped systems-engineering process. The eight steps described above apply at each level.
 </br>
 ![](/Image/Level%20by%20level%20decomposition%20the%20Vee%20diagram.jpg)
 </br>
-The left side of the V-model focus on the sort out all the requirements, identify subsystems, specify their functions, work out performance requirements, setup standards for interfaces. The design-manufacture at the bottom of the V-model relates to many different subjects. The final solution should be worked out by experts in the field. It should satisfy all the requirements. The right side of the V-model is focus on the design, which starts from the verification of whether all the components satisfy their requirements. After testing all the components, the next step will be the integration and verification of all subsystems. The last step is the integration and verification of the whole system, which eventually will be tested by the market and costumers. 
+The left side of the V-model covers defining requirements, identifying subsystems, specifying their functions, setting performance requirements, and establishing interface standards. Design and manufacturing at the bottom of the V-model involve many disciplines; subject-matter experts develop the solution to meet the requirements. The right side focuses on verification: first confirm that each component meets its requirements, then integrate and verify the subsystems, and finally integrate and verify the complete system. Ultimately, the market and customers evaluate the system.
 
-During the process, we should pay attention to the following three aspects, detail functions into behaviours; allocate non-behavioural requirements; maintain hierarchies and traceabilities. 
+During this process, pay attention to three aspects: decompose functions into behaviours, allocate non-behavioural requirements, and maintain hierarchies and traceability.
 
 #### 1. Detail functions into behaviours	
 
-Similar to the procedure discussed in chapter 5, use case behaviours can be described through functions realized by corresponding subsystems. Running description template can be used for describing behaviour, subsystem function responsibility and interface requirement. 
+As in Chapter 5, describe use-case behaviours in terms of the functions performed by the corresponding subsystems. A running-description template can document behaviour, subsystem responsibilities, and interface requirements.
 
-According to the system engineering procedure, functions should be assigned to low level subsystems. The procedure should be iterated until enough evidence suggests the subsystems can be designed, manufactured and tested. 
+In the systems-engineering process, assign functions to lower-level subsystems. Continue iterating until there is sufficient evidence that the subsystems can be designed, manufactured, and tested.
 
 #### 2. Allocate non-behavioural requirements: linked houses of quality	
 
-Just like the behavioural requirements, non-behavioural requirements should be allocated on subsystems as well. Some engineering characteristics, such as weight, should be allocated on every subsystem levels; other engineering characteristics, such as velocity, should be presented on the interactions between different subsystems. The process of allocation is preformed by connecting related quality houses. 
+Like behavioural requirements, non-behavioural requirements must also be allocated to subsystems. Some engineering characteristics, such as weight, should be allocated at every subsystem level; others, such as velocity, should be specified for interactions between subsystems. Allocate them by linking the relevant Houses of Quality.
 </br>
 ![](/Image/Level%20by%20level%20decomposition%20the%20Vee%20diagram%202.jpg)
 </br>
-Here we only show three levels of quality house. Ideally it should be applied on every subsystem level, and every procedure, such as manufacture, installation, running, uninstallation etc.
+Only three levels of the House of Quality are shown here. Ideally, apply it at every subsystem level and to every process, including manufacturing, installation, operation, and decommissioning.
 
 #### 3. Maintain hierarchies and traceabilities	
 
-Previously we have used simple templates to illustrate systems and their relations. For a more complicated system, it's necessary to keep track of the data, such as,
+The simple templates used so far illustrate systems and their relationships. For more complex systems, maintain records of items such as:
 
-- requirement traceability (trace the requirements in different system levels)
-- material manifest (including subsystem, components, module etc)
-- from behaviour to function and vice versa
-- the physical relation between subsystems
-- data and data stream
-- test plan
-- decomposed work structure
-- work schedule
+* Requirements traceability across system levels.
+* A materials manifest listing subsystems, components, modules, and so on.
+* Traceability between behaviour and function.
+* Physical relationships between subsystems.
+* Data and data flows.
+* Test plans.
+* The work breakdown structure.
+* The work schedule.
 
-Listed above are mostly datum with level structures. For example, through the material manifest we can find out a component belongs to which module in which subsystem. 
+Most of these records have a hierarchical structure. For example, a materials manifest shows which module and subsystem each component belongs to.
 
 ## d) Dive and surface: a system view	
 
-Dive is to analyse the questions in details, while surface is to summarize those details. During surface, we should focus on analysing the questions and environments in the system level. To determine the viability of the analysis, we should switch to dive and be more specific. The following table is used for the analysis.
+“Diving” means analyzing questions in detail; “surfacing” means summarizing those details. When surfacing, consider the questions and environment at the system level. To validate the analysis, dive back into the details and examine them more specifically. The following table supports this analysis.
 </br>
 ![](/Image/Dive%20and%20surface%20a%20system%20view.jpg)
 </br>
